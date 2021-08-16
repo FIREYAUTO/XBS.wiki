@@ -1,4 +1,5 @@
 # XBS Language
+This page is holds all the information about the syntax with keywords, if you're looking for expressions, go to the expressions page.
 ## Variable Delcaration
 ```
 set <Name> = <Expression>
