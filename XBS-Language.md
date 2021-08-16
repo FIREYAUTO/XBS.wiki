@@ -103,7 +103,7 @@ class Hi3 extends Hi with super {
 ```
 ***
 ## New & With
-Using the keyword **new**, you can create a new object with the given class. The only way to put parameters into the class you're creating, you must use **with**, and then put an array after. The array after the **with** keyword will be the parameters used in the **construct** function in the class.
+Using the keyword `new`, you can create a new object with the given class. The only way to put parameters into the class you're creating, you must use `with`, and then put an array after. The array after the `with` keyword will be the parameters used in the **construct** function in the class.
 ```
 new <Expression | Class> with <Expression | Array>
 ```
