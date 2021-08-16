@@ -39,6 +39,7 @@ if (true){
 ```
 ***
 ## Loops
+Loops are essential to a programming language. In XBS, loops can be complicated depending on what you need them for. Basic `for` loops are simple, but may look complicated to an untrained eye. The `for` loop requires 3 expressions, all of which should be numbers. The first expression is the value that the variable will get, and the second is the maximum number until the loop stops. The third expression is the increment, which will add its value to the variable's value. Next up, you have a `foreach` loop; they are also difficult to understand. Basically,  a `foreach` loop will loop through the given array, but there are multiple types of foreach. First, you have a `foreach` loop with `in`. When you have `in` in the loop, it will use the key in the list, and the key will be set to the variable name. Next, you have a `foreach` loop with `of`. When you have `of` in the loop, it will use the value in the list, and the value will be set to the variable name. Lastly, `foreach` with none of what I just mentioned, they are the most complex type, but provide an easier workflow if you want both **key** & **value** in the given list.
 ```
 for (<Name>=<Expression | Number>;<Expression | Number>;<Expression | Number>){}
 foreach (<Name List> <None | in | of> <Expression | List>){}
@@ -69,6 +70,7 @@ while (true){
 ```
 ***
 ## Del & Unset
+`del` & `unset` are keywords to delete and remove variables & indexes from lists. `del` is used to delete variables. `unset` is used to remove indexes from a list.
 ```
 del <Name>
 unset <Expression | Index>
@@ -82,6 +84,7 @@ unset Test.Hi;
 ```
 ***
 ## Classes
+Classes are essential to OOP, as they allow you to create objects based off the given class. There are multiple ways to interact with classes. The most complex class you could create is a `with super` class. `with super` classes can only be created as an extended class. It adds a **super** function to the class construct function. Calling the **super** function will call the upper class's construct function with the given arguments.
 ```
 class <Name> extends <Expression | Class> with super {}
 ```
@@ -99,6 +102,7 @@ class Hi3 extends Hi with super {
 ```
 ***
 ## New & With
+Using the keyword **new**, you can create a new object with the given class. The only way to put parameters into the class you're creating, you must use **with**, and then put an array after. The array after the **with** keyword will be the parameters used in the **construct** function in the class.
 ```
 new <Expression | Class> with <Expression | Array>
 ```
