@@ -76,7 +76,7 @@ while (true){
 del <Name>
 unset <Expression | Index>
 ```
-Example
+Example:
 ```
 set Hi = true;
 del Hi;
@@ -89,7 +89,7 @@ Classes are essential to OOP, as they allow you to create objects based off the 
 ```
 class <Name> extends <Expression | Class> with super {}
 ```
-Example
+Example:
 ```
 class Hi {
     construct=func(self){}
@@ -107,7 +107,7 @@ Using the keyword **new**, you can create a new object with the given class. The
 ```
 new <Expression | Class> with <Expression | Array>
 ```
-Example
+Example:
 ```
 class Test {
     construct=func(self Name){
@@ -123,7 +123,7 @@ Destructuring in XBS allows you to declare multiple variables at once, and it ad
 ```
 destruct [<...Names>] {<...Names=Values>}
 ```
-Example
+Example:
 ```
 destruct ["Hello" "World"] {
     default = "Invalid";
