@@ -84,7 +84,7 @@ unset Test.Hi;
 ```
 ***
 ## Classes
-Classes are essential to OOP, as they allow you to create objects based off the given class. There are multiple ways to interact with classes. The most complex class you could create is a `with super` class. `with super` classes can only be created as an extended class. It adds a **super** function to the class construct function. Calling the **super** function will call the upper class's construct function with the given arguments.
+Classes are essential to OOP, as they allow you to create objects based off the given class. There are multiple ways to interact with classes. The most complex class you could create is a `with super` class. `with super` classes can only be created as an extended class. It adds a **super** function to the class construct function. Calling the **super** function will call the upper class's construct function with the given arguments. Extended classes without ``with super`` will call the upper class's construct function with all the parameters in the called construct function.
 ```
 class <Name> extends <Expression | Class> with super {}
 ```
