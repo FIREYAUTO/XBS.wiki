@@ -43,3 +43,7 @@ XBS.Run(Code,Library.Standard,{
     PrintAST:false,
 });
 ```
+***
+# Notes
+* To see the documentation for the language, see the XBS Language & Expressions page.
+* This documentation is not finished yet, and I'll be making much of this easier to understand.
