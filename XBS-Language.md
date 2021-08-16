@@ -117,3 +117,18 @@ class Test {
 set x = new Test with ["Hello, world"];
 log(x.Name);
 ```
+***
+## Destructuring
+Destructuring in XBS allows you to declare multiple variables at once, and it adds some unique features to help declare them properly. Introducing, the `destruct` keyword. Destructuring is very risky to use, in the sense of you can declare variables with spaces and other invalid names. But, if used correctly it might make production of some code easier. The first expression in a destructure must be an array containing strings with the names of the variables. The next expression must be an object with the variable names declared with values. If there is a `default` index inside the object, all variable names not found inside the object will be replaced with the `default` value
+```
+destruct [<...Names>] {<...Names=Values>}
+```
+Example
+```
+destruct ["Hello" "World"] {
+    default = "Invalid";
+    Hello = "World";
+};
+log(Hello)
+log(World)
+```
