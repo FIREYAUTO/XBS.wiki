@@ -42,6 +42,7 @@ Operators are for math operations. They allow you to add, subtract, multiply, di
 <Expression> / <Expression> #Divide
 <Expression> ^ <Expression> #Exponent
 <Expression> % <Expression> #Modulus
+~<Expression> #Round
 ```
 Example
 ```
