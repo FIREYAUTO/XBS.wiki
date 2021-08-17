@@ -138,3 +138,23 @@ destruct ["Hello" "World"] {
 log(Hello)
 log(World)
 ```
+***
+### Stop & Send
+`stop` & `send` are both keywords to interrupt a loop or a function's completion. `stop` will stop a loop from running; it takes 0 arguments and cannot return anything. `send` will stop a function from running, and will return the expression after.
+```
+stop
+send <Expression>
+```
+Example
+```
+for (i=1;10;1){
+    if (i>3){
+        stop
+    }
+    log(i)
+}
+func test(){
+    send "Hi"
+}
+log(test())
+```
