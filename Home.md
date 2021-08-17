@@ -46,6 +46,7 @@ XBS.Run(Code,Library.Standard,{
 ***
 ### Running XBS Script Element
 Running XBS using a script element in HTML
+JS:
 ```js
 const XBSElements = document.querySelectorAll("script[language=xbs]");
 
@@ -58,6 +59,13 @@ for (let k=0;k<=XBSElements.length-1;k++){
         })()
     }
 }
+```
+HTML:
+```html
+<script language="xbs">
+set x = true;
+log("Hello, world!");
+</script>
 ```
 ***
 # Notes
