@@ -44,6 +44,22 @@ XBS.Run(Code,Library.Standard,{
 });
 ```
 ***
+### Running XBS Script Element
+Running XBS using a script element in HTML
+```js
+const XBSElements = document.querySelectorAll("script[language=xbs]");
+
+for (let k=0;k<=XBSElements.length-1;k++){
+    let v = XBSElements[k];
+    if (v){
+    	v.setAttribute("hidden",true);
+        (async function(){
+        	XBS.Run(v.innerHTML,Library.Standard)
+        })()
+    }
+}
+```
+***
 # Notes
 * To see the documentation for the language, see the XBS Language & Expressions page.
 * This documentation is not finished yet, and I'll be making much of this easier to understand.
