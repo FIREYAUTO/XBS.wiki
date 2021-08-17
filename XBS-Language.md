@@ -1,6 +1,6 @@
 # XBS Language
 This page is holds all the information about the syntax with keywords, if you're looking for expressions, go to the expressions page.
-## Variable Delcaration
+## Variable Declaration
 Variables are by far the most important part in a programming language. They allow you to save a given value to memory. Setting variables in **XBS** is pretty simple, as performed in the example below.
 ```
 set <Name> = <Expression>
