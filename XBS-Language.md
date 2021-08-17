@@ -1,6 +1,7 @@
 # XBS Language
 This page is holds all the information about the syntax with keywords, if you're looking for expressions, go to the expressions page.
 ## Variable Delcaration
+Variables are by far the most important part in a programming language. They allow you to save a given value to memory. Setting variables in **XBS** is pretty simple, as performed in the example below.
 ```
 set <Name> = <Expression>
 ```
@@ -9,7 +10,8 @@ Example:
 set Hello = "World!";
 ```
 ***
-## Function Delcaration
+## Function Declaration
+Functions are also up there on being very important. They allow you to run a block of code with inputted arguments as many times as you'd like. In **XBS**, functions are easy to create.
 ```
 func <Name>(<Parameters>){}
 func (<Parameters>){}
@@ -23,6 +25,7 @@ set x = {
 ```
 ***
 ## If Statements
+If statements are important for determining if the code in the block should run or not, depending on the input. If statements in **XBS** are similar to many other languages, but the main difference is that we use `elif` here.
 ```
 if (<Expression>){
 
