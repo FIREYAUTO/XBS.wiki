@@ -43,7 +43,7 @@ if (true){
 ```
 ***
 ### Loops
-Loops are essential to a programming language. In XBS, loops can be complicated depending on what you need them for. Basic `for` loops are simple, but may look complicated to an untrained eye. The `for` loop requires 3 expressions, all of which should be numbers. The first expression is the value that the variable will get, and the second is the maximum number until the loop stops. The third expression is the increment, which will add its value to the variable's value. Next up, you have a `foreach` loop; they are also difficult to understand. Basically,  a `foreach` loop will loop through the given array, but there are multiple types of foreach. First, you have a `foreach` loop with `in`. When you have `in` in the loop, it will use the key in the list, and the key will be set to the variable name. Next, you have a `foreach` loop with `of`. When you have `of` in the loop, it will use the value in the list, and the value will be set to the variable name. Lastly, `foreach` with none of what I just mentioned, they are the most complex type, but provide an easier workflow if you want both **key** & **value** in the given list.
+Loops are essential to a programming language. In XBS, loops can be complicated depending on what you need them for. Basic `for` loops are simple, but may look complicated to an untrained eye. The `for` loop requires 3 expressions, all of which should be numbers. The first expression is the value that the variable will get, and the second is the maximum number until the loop stops. The third expression is the increment, which will add its value to the variable's value. Next up, you have a `foreach` loop; they are also difficult to understand. Basically,  a `foreach` loop will loop through the given array, but there are multiple types of foreach. First, you have a `foreach` loop with `in`. When you have `in` in the loop, it will use the key in the list, and the key will be set to the variable name. Next, you have a `foreach` loop with `of`. When you have `of` in the loop, it will use the value in the list, and the value will be set to the variable name. Lastly, `foreach` with none of what I just mentioned, they are the most complex type, but provide an easier workflow if you want both **key** & **value** in the given list. _Pro tip_: `foreach` loops that have two variables can have the `as` keyword after to provide more readability.
 ```
 for (<Name>=<Expression | Number>;<Expression | Number>;<Expression | Number>){}
 foreach (<Name List> <None | in | of> <Expression | List>){}
@@ -63,8 +63,11 @@ foreach (k in ["Hi"]){
 foreach (v of ["Hi"]){
     log(v);
 }
-#> For Each Loop (Both) <#
+#> For Each Loop (None & As) <#
 foreach (k,v ["Hi"]){
+    log(k+": "+v);
+}
+foreach (k,v as ["Hi"]){
     log(k+": "+v);
 }
 #> While Loop <#
