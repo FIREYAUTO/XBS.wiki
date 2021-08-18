@@ -75,9 +75,10 @@ class Vector3 {
 
 #> Vector3 Test <#
 
-set Direction = new Vector3 with [1,1,0];
-set Normal = new Vector3 with [0,1,0];
-set Reflected = Normal::Reflect(Direction);
+set Direction = new Vector3 with [1,1,0]; #Directional vector
+set Normal = new Vector3 with [0,1,0]; #Surface normal
+set Reflected = Normal::Reflect(Direction); #Reflected directional vector
+#> Normalize base vectors for logging <#
 Direction = Direction::Normalize();
 Normal = Normal::Normalize();
 
