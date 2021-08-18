@@ -158,3 +158,13 @@ func test(){
 }
 log(test())
 ```
+***
+### IsA
+The `isa` keyword is used to check if the object is an instance of a class. It currently does not allow you to check if it's a class of a defined class inside the code.
+```
+<Expression | Object> isa <Expression | Object>
+```
+Example:
+```
+log({} isa object)
+```
