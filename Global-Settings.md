@@ -10,7 +10,7 @@ Example:
 ***
 ### One Usage
 I wrote a code editor for XBS, and it comes with an extension to the Standard library. It adds a `require` function. Here is how requires work
-**ReadOnly** Module
+> **ReadOnly** Module
 ```
 class ReadOnly {
 	construct=func(self Props){
@@ -23,7 +23,7 @@ class ReadOnly {
 @type="module";
 @exports=ReadOnly
 ```
-**Main Script**
+> **Main Script**
 ```
 set ReadOnly = require("ReadOnly");
 set x = new ReadOnly with [{Hello="World"}];
