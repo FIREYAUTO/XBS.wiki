@@ -87,4 +87,39 @@ log("Normal: ",Normal::ToString());
 log("Reflected: ",Reflected::ToString());
 ```
 ***
+### Reverse Word Game
+The code below is the first game made in XBS. It prompts you to reverse a given word. If you get it incorrect you lose.
+```
+set Game = {
+	Name="XBS Game";
+	Words=["hello";"xbs";"game";"test";"play";"cool";"work";"office","world";"earth";"html";"css";"code";"math";"string";"number";"array";"object"];
+	Failed=false;
+	Points=0;
+	Interval=null;
+	Play=func(self){
+		set Word = self.Words[rnd(0;(?self.Words)-1)];
+		set Response = window->prompt("Input the word '"+Word+"' 
+ backwards");
+		if (string.reverse(Word)!=Response){
+			self:Failed=true;
+		}
+		del Word;del Response;
+	};
+	Start=func(self){
+		log("Welcome to "+self.Name+"!");
+		self:Interval=window->setInterval(func(){
+			self::Play();
+			if (self.Failed){
+				window->clearInterval(self.Interval);
+				log("Sorry, you failed! You got "+self.Points+" Points!");
+			} else {
+				log("Correct!");
+				self:Points+=1;
+			}
+		},1000);
+	};
+};
+
+Game::Start();
+```
 More advanced examples coming soon...
