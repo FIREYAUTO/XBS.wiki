@@ -122,4 +122,5 @@ set Game = {
 
 Game::Start();
 ```
+***
 More advanced examples coming soon...
