@@ -50,15 +50,12 @@ Running XBS using a script element in HTML
 ```js
 const XBSElements = document.querySelectorAll("script[language=xbs]");
 
-for (let k=0;k<=XBSElements.length-1;k++){
-    let v = XBSElements[k];
-    if (v){
-    	v.setAttribute("hidden",true);
-        (async function(){
-        	XBS.Run(v.innerHTML,Library.Standard)
-        })()
-    }
+async function RunCode(Code,Lib){
+	Lib=Lib||Library.Standard;
+    try{XBS.Run(Code,Lib)}catch(e){document.write(e)}
 }
+
+XBSElements.forEach(v=>RunCode(v.innerHTML));
 ```
 ### HTML:
 ```html
