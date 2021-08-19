@@ -168,3 +168,17 @@ Example:
 ```
 log({} isa object)
 ```
+***
+### Using
+The `using` keyword can be lesser known and more complex. It's purpose is to provide an easy workflow when calling methods inside of objects. When using the `using` keyword, you put an object after it that you want to use. It will use the methods in the objects inside the block of code instead of you having to index the object yourself.
+```
+using <Expression | Object> { <Code> }
+```
+Example:
+```
+set x = 2;
+using math {
+	x=pow(x,3);
+}
+log(x);
+```
