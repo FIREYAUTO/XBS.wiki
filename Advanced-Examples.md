@@ -123,4 +123,24 @@ set Game = {
 Game::Start();
 ```
 ***
+### Holder using `using`
+The code below is an example of using the keyword `using`. Although it wouldn't be worth it for something like this, it's just an example showing how it could be used.
+```
+set Holder = {
+	Props={};
+	NewProp=func(self,Name,Value){
+		using self{
+			Props:[Name]=Value;
+		}
+	};
+	GetProp=func(self,Name){
+		using self{
+			send Props[Name];
+		}
+	}
+}
+
+Holder::NewProp("Hello","World!");
+log(Holder::GetProp("Hello"));
+```
 More advanced examples coming soon...
