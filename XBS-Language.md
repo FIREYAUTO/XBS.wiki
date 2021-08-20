@@ -182,3 +182,17 @@ using math {
 }
 log(x);
 ```
+***
+## Swap
+There is a `swap` keyword that allows you to swap to variables.
+```
+swap <v1> <v2>
+```
+Example:
+```
+set x = 1;
+set y = 2;
+swap x y;
+log(x);
+log(y);
+```
