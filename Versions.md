@@ -3,7 +3,7 @@
 ***
 # Version 0.0.0.1 (First recorded version)
 Added:
-> \+ Nothing
+> \+ `in` keyword has expanded features now. You can do something like `"he" in "hello"` and `"hi" in ["hi"]` and `"hi" in {hi="works"}`. This will return a boolean.
 
 Removed:
 
