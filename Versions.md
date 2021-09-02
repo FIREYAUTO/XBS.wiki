@@ -3,16 +3,15 @@
 ***
 # Version 0.0.0.1 (First recorded version)
 Added:
-```
-+ Nothing
-```
+> \+ Nothing
+
 Removed:
-```
-- Nothing
-```
+
+> \- Nothing
+
 Fixed:
-```
-~ User-defined classes now support isa check with extended classes.
-```
+
+> \~ User-defined classes now support `isa` check with extended classes. 
+
 ***
 More soon...
