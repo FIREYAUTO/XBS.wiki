@@ -12,7 +12,7 @@ Removed:
 ```
 Fixed:
 ```
-~ Nothing
+~ User-defined classes now support isa check with extended classes.
 ```
 ***
 More soon...
