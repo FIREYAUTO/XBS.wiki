@@ -9,7 +9,7 @@ Lists are very important for storing data. There are two types of lists: Arrays 
 ```
 Example
 ```
-set a = ["Hello""World!"];
+set a = ["Hello","World!"];
 set b = {"Hello"="World"};
 ```
 ***
