@@ -183,7 +183,7 @@ using math {
 log(x);
 ```
 ***
-## Swap
+### Swap
 There is a `swap` keyword that allows you to swap to variables.
 ```
 swap <v1> <v2>
@@ -195,4 +195,32 @@ set y = 2;
 swap x y;
 log(x);
 log(y);
+```
+# Typed XBS Keywords
+> These are features that are **only** available in `Typed XBS`. To use these features, please make sure you're using Typed XBS
+### Switch
+The `switch` keyword is very similar to its JS counterpart, but there is a difference that makes it slightly superior.
+```
+switch (<Expression>){
+    case (<Expression>){<Code>}
+    def {<Code>}
+}
+```
+Example:
+```
+func SwitchTest(x){
+	switch(x){
+		case(1){
+			log("x is 1");
+		}case(2){
+			log("x is 2");
+		}def{
+			log("x didn't match any cases");
+		}
+	}
+}
+
+SwitchTest(1);
+SwitchTest(2);
+SwitchTest(3);
 ```
