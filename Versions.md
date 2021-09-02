@@ -5,6 +5,8 @@
 Added:
 > \+ `in` keyword has expanded features now. You can do something like `"he" in "hello"` and `"hi" in ["hi"]` and `"hi" in {hi="works"}`. This will return a boolean.
 
+> \+ Added `const` variables, they are constants and cannot be changed.
+
 Removed:
 
 > \- Nothing
