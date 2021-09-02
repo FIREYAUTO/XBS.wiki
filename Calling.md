@@ -3,7 +3,7 @@ Calling is used to call functions and methods inside classes/objects. There are 
 ### Regular Calling
 Calling functions is as easy as below, the most common method of calling
 ```
-func add(a b){
+func add(a,b){
     send a + b;
 }
 log(add(1 2));
@@ -14,7 +14,7 @@ Self calling is used for methods of objects. The first parameter of self calling
 ```
 set x = {
     props={name="Hello, world!"}
-    get=func(self n){
+    get=func(self,n){
         send self.props[n];
     }
 }
