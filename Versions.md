@@ -7,6 +7,8 @@ Added:
 
 > \+ Added `const` variables, they are constants and cannot be changed.
 
+> \+ Added `++` and `--` operators. Used to increment and decrement numbers by 1.
+
 Removed:
 
 > \- Nothing
