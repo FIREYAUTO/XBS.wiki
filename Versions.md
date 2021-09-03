@@ -15,7 +15,9 @@ Removed:
 
 Fixed:
 
-> \~ User-defined classes now support `isa` check with extended classes. 
+> \~ User-defined classes now support `isa` check with extended classes.
+
+> \~ Fixed an expressional parsing bug with `()`.
 
 ***
 More soon...
