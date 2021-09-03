@@ -225,3 +225,12 @@ SwitchTest(1);
 SwitchTest(2);
 SwitchTest(3);
 ```
+### Const
+The `const` keyword is the same as the `set` keyword, except the declared variable is a constant. This means the variable cannot be changed.
+```
+const <Name> = <Expression>
+```
+Example:
+```
+const Hello = "World!";
+```
