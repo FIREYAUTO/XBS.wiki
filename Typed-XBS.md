@@ -1,5 +1,6 @@
 # Typed XBS
-> These are features that are **only** available in `Typed XBS`. To use these features, please make sure you're using Typed XBS\n
+> These are features that are **only** available in `Typed XBS`. To use these features, please make sure you're using Typed XBS
+
 In Typed XBS, anything that has a type assigned to it will error if it's set to a type that doesn't match its own.
 ### Typed Variables
 ```
