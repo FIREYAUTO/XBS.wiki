@@ -237,9 +237,13 @@ const Hello = "World!";
 ```
 ***
 ### Repeat
-The `repeat` keyword is used to loop a block of code a specific number of times easily.
+The `repeat` keyword is used to loop a block of code a specific number of times easily. Some extra features to the `repeat` loop is that you can have a variable representing the current loop number.
 ```
 repeat <Number> {
+    <Code>
+}
+#With Variable
+repeat <Number> as <Name> {
     <Code>
 }
 ```
@@ -247,5 +251,9 @@ Example:
 ```
 repeat 4 {
     log("Hello, world!");
+}
+#With Variable
+repeat 4 as i {
+    log(i);
 }
 ```
