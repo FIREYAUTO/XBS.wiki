@@ -1,6 +1,16 @@
 # Versions
 > This page will go over the versions of XBS, and only the Typed XBS branch.
 ***
+# Version 0.0.0.2
+Added:
+> \+ `repeat` keyword to loop a block of code a given amount of times easily.
+
+Removed:
+> \- Nothing
+
+Fixed:
+> \~ Nothing
+
 # Version 0.0.0.1 (First recorded version)
 Added:
 > \+ `in` keyword has expanded features now. You can do something like `"he" in "hello"` and `"hi" in ["hi"]` and `"hi" in {hi="works"}`. This will return a boolean.
