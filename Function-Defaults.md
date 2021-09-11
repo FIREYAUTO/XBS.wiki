@@ -16,7 +16,8 @@ log(sqrt(4));
 ***
 ### Typed XBS
 > This is a feature that is **only** available in `Typed XBS`. To use this feature, please make sure you're using Typed XBS.
-    In Typed XBS, function defaults are different from the regular XBS. They are also much better in my opinion, because it doesn't require another object at the end of a function.
+
+In Typed XBS, function defaults are different from the regular XBS. They are also much better in my opinion, because it doesn't require another object at the end of a function.
 ```
 func <Name>(<...Parameters>){<Code>}
 ```
