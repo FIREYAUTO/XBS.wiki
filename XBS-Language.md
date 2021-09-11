@@ -225,6 +225,7 @@ SwitchTest(1);
 SwitchTest(2);
 SwitchTest(3);
 ```
+***
 ### Const
 The `const` keyword is the same as the `set` keyword, except the declared variable is a constant. This means the variable cannot be changed.
 ```
@@ -233,4 +234,18 @@ const <Name> = <Expression>
 Example:
 ```
 const Hello = "World!";
+```
+***
+### Repeat
+The `repeat` keyword is used to loop a block of code a specific number of times easily.
+```
+repeat <Number> {
+    <Code>
+}
+```
+Example:
+```
+repeat 4 {
+    log("Hello, world!");
+}
 ```
