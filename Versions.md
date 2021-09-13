@@ -13,7 +13,7 @@ Added:
 > \+ Bitwise operators `&&` and, `||` or, `^^` xor, `~~` not, `<<` zero fill left shift, `>>` zero fill right shift, `&>` signed right shift.
 
 Removed:
-> \- Nothing
+> \- `foreach` keyword with two variable names **must** include an `as` keyword now. This was an old XBS feature that never got removed until now.
 
 Fixed:
 > \~ Fixed an expressional issue with Identifiers, if you have one identifier in front of another it should now error. This change may be reverted if some code stops working in the future.
