@@ -16,7 +16,7 @@ Removed:
 > \- Nothing
 
 Fixed:
-> \~ Nothing
+> \~ Fixed an expressional issue with Identifiers, if you have one identifier in front of another it should now error. This change may be reverted if some code stops working in the future.
 ***
 # Version 0.0.0.2
 Added:
