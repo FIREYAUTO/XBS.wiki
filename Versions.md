@@ -11,6 +11,8 @@ Removed:
 Fixed:
 > \~ (Post-Release Fix) Fixed repeat loop expressional parsing. The number the repeat loop used to loop through wasn't interpreted at all so any expression wouldn't work.
 
+> \~ (Post-Release Fix) Fixed string tokenization. Escape characters should work properly now.
+
 # Version 0.0.0.1 (First recorded version)
 Added:
 > \+ `in` keyword has expanded features now. You can do something like `"he" in "hello"` and `"hi" in ["hi"]` and `"hi" in {hi="works"}`. This will return a boolean.
