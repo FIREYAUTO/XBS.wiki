@@ -9,7 +9,7 @@ Removed:
 > \- Nothing
 
 Fixed:
-> \~ Nothing
+> \~ (Post-Release Fix) Fixed repeat loop expressional parsing. The number the repeat loop used to loop through wasn't interpreted at all so any expression wouldn't work.
 
 # Version 0.0.0.1 (First recorded version)
 Added:
