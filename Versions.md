@@ -1,7 +1,7 @@
 # Versions
 > This page will go over the versions of XBS, and only the Typed XBS branch.
 
-# Version Help
+### Version Help
 To understand the version format, read below:
 
 > The last number in the version format represents minor updates, like adding keywords or fixing bugs. The second to last number represents updates with more than a couple of features. The second number represents bigger updates, like major changes to some of the components to XBS. The first number represents changes to the entire language, like an entirely different system to run XBS.
