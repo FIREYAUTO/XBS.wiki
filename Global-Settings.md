@@ -1,5 +1,5 @@
 # Global Settings
-When you call the `XBS.Run` function, it will return an object that has another object inside it called `GlobalSettings`. Global Settings are settings defined in the XBS code itself, and allow you to create modules and exports if used correctly. To define a new global setting, use the `@` keyword.
+When you call the `XBS.Run` function, it will return an object that has another object inside it called `GlobalSettings`. Global Settings are settings defined in the XBS code itself, and allow you to create modules and exports if used correctly. To define a new global setting, use the `@` syntax.
 ```
 @<Name> = <Expression>
 ```
