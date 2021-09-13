@@ -49,10 +49,21 @@ Example
 set a = 1 + 1;
 set b = 2 * 3;
 ```
-### Typed XBS
+# Typed XBS
 > This is a feature that is **only** available in `Typed XBS`. To use this feature, please make sure you're using Typed XBS.
 
 In Typed XBS, expressions are parsed differently in some cases. In regular XBS, expressional parsing only happens during a specific state, like making a variable for example. In Typed XBS, expressional parsing can happen as if it were a chunk of code; this makes it possible to do things previously impossible.
 ```
 (log|print)("Hello, world!") #This will not work in regular XBS
+```
+***
+### Bitwise Operators
+```
+<Number> && <Number> #Bitwise And
+<Number> || <Number> #Bitwise Or
+<Number> ^^ <Number> #Bitwise Xor
+<Number> << <Number> #Bitwise Zero fill left shift
+<Number> >> <Number> #Bitwise Zero fill right shift
+<Number> &> <Number> #Bitwise Signed right shift
+~~ <Number> #Bitwise Not
 ```
