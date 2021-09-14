@@ -61,3 +61,27 @@ log(x::at(0)::char());
 # Type Checking
 Added in _v0.0.1.0_, XBS has a new type checking system that allows for a lot of customizable types.
 ### TypeSet
+There is a `typeset` keyword which allows you to create custom types.
+```
+typeset <Name> = <Type>
+```
+Example:
+```
+typeset StringOrNumber = string | number;
+typeset NumberArray = [number];
+typeset NumberObject = {[string]:number};
+```
+### Type Operators
+```
+<Type> | <Type> #Union operator; allows to check if a type is one or another
+<Type> & <Type> #Concat operator; checks the type with both given types.
+?<Type> #IsNull operator; allows types to be null or the given type.
+[<Type>] #Array type; forces array indexes to be a given type.
+{[<Type>]:<Type>} #Typed-Object type; forces object keys and values to be their respective types
+{<Identifier|Constant>:<Type>} #Object type; forces the given key in the object to be the given type
+```
+### Valid Types
+Below is a list of all valid XBS built-in types:
+```
+any, string, number, function, array, object, boolean, null
+```
