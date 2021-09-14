@@ -58,3 +58,6 @@ set x:string = "Hello, world!";
 log(x::reverse());
 log(x::at(0)::char());
 ```
+# Type Checking
+Added in _v0.0.1.0_, XBS has a new type checking system that allows for a lot of customizable types.
+### TypeSet
