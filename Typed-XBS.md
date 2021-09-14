@@ -60,16 +60,16 @@ log(x::at(0)::char());
 ```
 # Type Checking
 Added in _v0.0.1.0_, XBS has a new type checking system that allows for a lot of customizable types.
-### TypeSet
-There is a `typeset` keyword which allows you to create custom types.
+### SetType
+There is a `settype` keyword which allows you to create custom types.
 ```
-typeset <Name> = <Type>
+settype <Name> = <Type>
 ```
 Example:
 ```
-typeset StringOrNumber = string | number;
-typeset NumberArray = [number];
-typeset NumberObject = {[string]:number};
+settype StringOrNumber = string | number;
+settype NumberArray = [number];
+settype NumberObject = {[string]:number};
 ```
 ### Type Operators
 ```
