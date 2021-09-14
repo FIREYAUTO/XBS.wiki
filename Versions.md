@@ -8,6 +8,16 @@ To understand the version format, read below:
 
 Versions in XBS can be updated as the same version for a couple of days, but after awhile the version number will be changed.
 ***
+# Version 0.0.1.0
+Added:
+> \+ An entirely new type checking system which supports type unions, type concats, and custom types. See the **Typed XBS** page for more information.
+
+Removed:
+> \- Old type checking system
+
+Fixed:
+> \~ Nothing
+***
 # Version 0.0.0.3
 Added:
 > \+ Bitwise operators `&&` and, `||` or, `^^` xor, `~~` not, `<<` zero fill left shift, `>>` zero fill right shift, `&>` signed right shift.
