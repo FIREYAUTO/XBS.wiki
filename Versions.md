@@ -12,6 +12,8 @@ Versions in XBS can be updated as the same version for a couple of days, but aft
 Added:
 > \+ Bitwise operators `&&` and, `||` or, `^^` xor, `~~` not, `<<` zero fill left shift, `>>` zero fill right shift, `&>` signed right shift.
 
+> \+ Custom `math` global inside the `library.js` file
+
 Removed:
 > \- `foreach` keyword with two variable names **must** include an `as` keyword now. This was an old XBS feature that never got removed until now.
 
