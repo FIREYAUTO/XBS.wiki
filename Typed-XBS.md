@@ -39,6 +39,20 @@ func Add(a:number,b:number):number{
 }
 ```
 ***
+### Function Varargs and Unpacking
+In Typed XBS, there is vararg and array unpacking support. The syntax to use these features is `*`, but just wait. It may look confusing without examples
+```
+func Add(*Numbers:[number]=[]):number{
+    set x = 0;
+    foreach(v of Numbers){
+        x+=v;
+    }
+    send x;
+}
+set Numbers:[number] = [1,2,3];
+log(Add(*Numbers)) #Output should be "6"
+```
+***
 ### Typed Objects
 ```
 set <Name>:object = {
