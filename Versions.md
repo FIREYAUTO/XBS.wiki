@@ -12,6 +12,8 @@ Versions in XBS can be updated as the same version for a couple of days, but aft
 Added:
 > \+ Entirely new tokenizer which is much better than the previous one. Escape characters in strings are better as a result of this. If you experience any new issues please report them to me.
 
+> \+ Added vararg syntax for function parameters and an unpack syntax for unpacking arrays.
+
 Removed:
 > \- Old tokenizer
 
