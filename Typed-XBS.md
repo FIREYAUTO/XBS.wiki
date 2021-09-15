@@ -52,6 +52,22 @@ func Add(*Numbers:[number]=[]):number{
 set Numbers:[number] = [1,2,3];
 log(Add(*Numbers)) #Output should be "6"
 ```
+Another example:
+In the XBS code editor, the `ucall` function is a function added by JS to the standard library. Its functionality was designed before array unpacking. Both functions do the same thing.
+```
+ucall(log,["Hello,"," world!"]);
+log(*["Hello,"," world!"]);
+```
+`ucall` JS Source:
+```js
+Library.Standard.AddGlobal("ucall",function(callback,params){
+    if (params instanceof Array){
+        return callback(...params);
+    } else {
+        return callback(params);
+    }
+});
+```
 ***
 ### Typed Objects
 ```
