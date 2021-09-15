@@ -8,6 +8,16 @@ To understand the version format, read below:
 
 Versions in XBS can be updated as the same version for a couple of days, but after awhile the version number will be changed.
 ***
+# Version 0.0.1.1
+Added:
+> \+ Entirely new tokenizer which is much better than the previous one. Escape characters in strings are better as a result of this. If you experience any new issues please report them to me.
+
+Removed:
+> \- Old tokenizer
+
+Fixed:
+> \~ Nothing
+***
 # Version 0.0.1.0
 Added:
 > \+ An entirely new type checking system which supports type unions, type concats, and custom types. See the **Typed XBS** page for more information.
