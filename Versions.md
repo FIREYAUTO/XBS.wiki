@@ -10,7 +10,7 @@ Versions in XBS can be updated as the same version for a couple of days, but aft
 ***
 # Version 0.0.1.2
 Added:
-> \+ Nothing
+> \+ New `try` statement. Allows errors to be sent to the `catch` statement after.
 
 Removed:
 > \- Nothing
