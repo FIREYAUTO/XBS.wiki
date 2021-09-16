@@ -171,7 +171,7 @@ log({} isa object)
 > In Typed XBS, the `isa` keyword will work with classes that you've defined in your code.
 ***
 ### Using
-The `using` keyword can be lesser known and more complex. It's purpose is to provide an easy workflow when calling methods inside of objects. When using the `using` keyword, you put an object after it that you want to use. It will use the methods in the object inside the block of code instead of you having to index the object yourself.
+The `using` keyword can be lesser known and more complex. It's purpose is to provide an easy workflow when calling methods inside of objects. When using the `using` keyword, you put an object after it that you want to use. It will use the methods in the object inside the block of code instead of you having to index the object yourself. **Note: In Typed XBS, there is an extension to the `using` statement called `exclude`.
 ```
 using <Expression | Object> { <Code> }
 ```
@@ -182,6 +182,12 @@ using math {
 	x=pow(x,3);
 }
 log(x);
+
+#Typed XBS Exclude
+
+using math exclude [log] {
+    log(sin(rad(90)));
+}
 ```
 ***
 ### Swap
