@@ -1,3 +1,5 @@
+![XBS Icon](https://raw.githubusercontent.com/FIREYAUTO/XBS/main/images/xbsicon.svg)
+
 # XBS Documentation
 ### XBS Global
 ```js
