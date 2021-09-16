@@ -1,3 +1,5 @@
+XBS Programming Language Wiki
+
 ![XBS Icon](https://raw.githubusercontent.com/FIREYAUTO/XBS/main/images/xbsicon.svg)
 
 # XBS Documentation
