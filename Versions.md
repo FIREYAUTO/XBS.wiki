@@ -12,6 +12,8 @@ Versions in XBS can be updated as the same version for a couple of days, but aft
 Added:
 > \+ New `try` statement. Allows errors to be sent to the `catch` statement after.
 
+> \+ Added a percent of operator `%%`. Example: 50 % of 1, `50%%1`
+
 Removed:
 > \- Nothing
 
