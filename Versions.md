@@ -18,6 +18,8 @@ Added:
 
 > \+ Added a new keyword `chunk` for parsing a block of code separately from another without any conditional statements.
 
+> \+ Added an `exclude` keyword, which is used in the `using` statement to exclude a specific variable name from the target.
+
 Removed:
 > \- Old tokenizer
 
