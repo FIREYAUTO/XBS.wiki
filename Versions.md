@@ -16,6 +16,8 @@ Added:
 
 > \+ Added a new operator `=>` which allows for advanced chunk parsing. See the **Typed XBS** page for more info.
 
+> \+ Added a new keyword `chunk` for parsing a block of code separately from another without any conditional statements.
+
 Removed:
 > \- Old tokenizer
 
