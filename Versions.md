@@ -25,6 +25,8 @@ Fixed:
 > \~ Fixed a parsing issue with the ACP Operator `=>`, it would skip over line-end tokens which would break a lot. It was previously implemented for the `?` operator, and now the `?` operator only skips line-ends.
 
 > \~ Fixed an issue that was never fixed. You can now index things with keyword names as well as set keyword names in objects. `Object.set` previously wouldn't work, but now it should work as intended (This is only an example).
+
+> \~ Fixed an issue with complex expression parsing. Complex expressions will **NOT** be parsed now if the current token is a line-end `;` or comma `,`.
 ***
 # Version 0.0.1.1
 Added:
