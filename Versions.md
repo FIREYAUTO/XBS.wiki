@@ -14,6 +14,10 @@ Added:
 
 > \+ Added a percent of operator `%%`. Example: 50 % of 1, `50%%1`
 
+> \+ Added a new keyword `define`. A `define` statement is similar to the `chunk` statement but it's used for more portability.
+
+> \+ Added a new operator `<<` (Placement Operator) which is used to run `define` statements.
+
 Removed:
 > \- Nothing
 
