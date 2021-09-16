@@ -283,3 +283,31 @@ func equals1(x){
 log(equals1(1));
 log(equals1(2));
 ```
+***
+### Try & Catch
+The `try` statement allows errors to be caught by a `catch` statement. The code below should explain more
+```
+try {
+    <Code>
+} catch (<VariableName>) { #The "catch" keyword is required after a "try" statement
+    <Code>
+} finally { #This "finally" keyword is optional
+    <Code>
+}
+```
+Example:
+```
+func GreaterThan10(a:number){
+	try {
+		if (a>10){
+			error("Greater than 10!");
+		}
+		send false;
+	}catch(e){
+		send(e);
+	}
+}
+
+log(GreaterThan10(10));
+log(GreaterThan10(11));
+```
