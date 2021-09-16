@@ -22,7 +22,7 @@ Removed:
 > \- Old tokenizer
 
 Fixed:
-> \~ Nothing
+> \~ Fixed an issue with a `()` expression in type checking
 ***
 # Version 0.0.1.0
 Added:
