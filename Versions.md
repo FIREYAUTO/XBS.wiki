@@ -23,6 +23,8 @@ Removed:
 
 Fixed:
 > \~ Fixed an issue with a `()` expression in type checking
+
+> \~ Fixed an another issue with expressional parsing
 ***
 # Version 0.0.1.0
 Added:
