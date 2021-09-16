@@ -14,6 +14,8 @@ Added:
 
 > \+ Added vararg syntax for function parameters and an unpack syntax for unpacking arrays.
 
+> \+ Added a new operator `=>` which allows for advanced chunk parsing. See the **Typed XBS** page for more info.
+
 Removed:
 > \- Old tokenizer
 
