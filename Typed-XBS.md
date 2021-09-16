@@ -115,3 +115,15 @@ Below is a list of all valid XBS built-in types:
 ```
 any, string, number, function, array, object, boolean, null
 ```
+***
+### Advanced Chunk Parsing Operator
+In Typed XBS, there is an operator that allows you to parse code as if it were a chunk. The `=>` operator is very risky to use though, as it may not always work. Here is an example of this feature being used.
+```
+func equals1(x){
+	(x==1)&=>send true;send false;
+}
+
+log(equals1(1));
+log(equals1(2));
+```
+Notice how we didn't need to use an if statement to do this and it produces the same result.
