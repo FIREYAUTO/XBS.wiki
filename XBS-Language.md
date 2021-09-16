@@ -257,3 +257,23 @@ repeat 4 as i {
     log(i);
 }
 ```
+***
+### Chunk
+In Typed XBS, there is a `chunk` keyword. This keyword allows you to run a block of code separately from another without any conditional statements. This keyword should mainly be used when using the advanced chunk parsing operator `=>`. 
+```
+chunk {
+    <Code>
+}
+```
+Example:
+```
+func equals1(x){
+	(x==1)&=>chunk{
+		log(x+"==1");
+		send true
+	};send false;
+}
+
+log(equals1(1));
+log(equals1(2));
+```
