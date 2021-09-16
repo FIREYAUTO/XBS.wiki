@@ -8,6 +8,16 @@ To understand the version format, read below:
 
 Versions in XBS can be updated as the same version for a couple of days, but after awhile the version number will be changed.
 ***
+# Version 0.0.1.2
+Added:
+> \+ Nothing
+
+Removed:
+> \- Nothing
+
+Fixed:
+> \~ Fixed a parsing issue with the ACP Operator `=>`, it would skip over line-end tokens which would break a lot. It was previously implemented for the `?` operator, and now the `?` operator only skips line-ends.
+***
 # Version 0.0.1.1
 Added:
 > \+ Entirely new tokenizer which is much better than the previous one. Escape characters in strings are better as a result of this. If you experience any new issues please report them to me.
