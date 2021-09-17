@@ -76,3 +76,6 @@ log("Hello, world!");
 # Future of XBS
 * I will plan on expanding the `Library` global to allow easier use and creation of a custom XBS environment. This includes methods for all datatypes, instead of using the already existing methods from the parent language.
 * A more easy-to-understand wiki for the structure of XBS. Currently, you must be skilled to use XBS.
+***
+# Information
+* XBS on Rosetta Code: [XBS on Rosetta Code](https://www.rosettacode.org/wiki/Category:XBS)
