@@ -312,7 +312,7 @@ log(GreaterThan10(10));
 log(GreaterThan10(11));
 ```
 ***
-# Define & Placement Operator
+### Define & Placement Operator
 The `define` keyword allows you to define a variable as a chunk of code, which can be ran using the placement operator `<<`. The placement operator might be confusing due to it being the same operator as left bit-shift operator; the only difference is that the left bit-shift operator is used in complex expressions while the placement operator is not.
 ```
 define <Name> as {
