@@ -79,3 +79,4 @@ log("Hello, world!");
 ***
 # Information
 * XBS on Rosetta Code: [XBS on Rosetta Code](https://www.rosettacode.org/wiki/Category:XBS)
+* Public Code Editor: [XBS Code Editor](https://js.do/FIREYAUTO/xbscodeeditor)
