@@ -8,6 +8,13 @@ To understand the version format, read below:
 
 Versions in XBS can be updated as the same version for a couple of days, but after awhile the version number will be changed.
 ***
+# Version 0.0.1.3
+Added:
+> \+ DefineBlock class for define statements. Using the placement operator `<<` requires you to use an instance of the DefineBlock class; aka `define <Name> as {<Code>}`
+
+Removed:
+> \- Define statement object (see first addition to version)
+***
 # Version 0.0.1.2
 Added:
 > \+ New `try` statement. Allows errors to be sent to the `catch` statement after.
