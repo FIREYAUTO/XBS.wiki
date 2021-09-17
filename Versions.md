@@ -14,6 +14,9 @@ Added:
 
 Removed:
 > \- Define statement object (see first addition to version)
+
+Fixed:
+> \~ Nothing
 ***
 # Version 0.0.1.2
 Added:
