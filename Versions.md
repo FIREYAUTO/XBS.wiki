@@ -8,6 +8,16 @@ To understand the version format, read below:
 
 Versions in XBS can be updated as the same version for a couple of days, but after awhile the version number will be changed.
 ***
+# Version 0.0.1.4
+Added:
+> \+ Nothing
+
+Removed:
+> \- Nothing
+
+Fixed:
+> \~ Temporary patch for advanced object properties, previously selfcalling wouldn't work with __index. It should now. In the future advanced object properties will be remade completely so they work correctly all the time.
+***
 # Version 0.0.1.3
 Added:
 > \+ DefineBlock class for define statements. Using the placement operator `<<` requires you to use an instance of the DefineBlock class; aka `define <Name> as {<Code>}`
