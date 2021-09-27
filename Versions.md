@@ -8,6 +8,16 @@ To understand the version format, read below:
 
 Versions in XBS can be updated as the same version for a couple of days, but after awhile the version number will be changed.
 ***
+# Version 0.0.1.5
+Added:
+> \+ Internal manipulation with self-call token `::`. See the **Internal Manipulation** page for more information.
+
+Removed:
+> \- Nothing
+
+Fixed:
+> \~ An expressional parsing issues with lineend tokens `;` and comma tokens `,`. Any type of expression won't be parsed if those two tokens are the current token.
+***
 # Version 0.0.1.4
 Added:
 > \+ Nothing
