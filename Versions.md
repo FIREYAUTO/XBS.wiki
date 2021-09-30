@@ -19,6 +19,8 @@ Removed:
 
 Fixed:
 > \~ An expressional parsing issues with lineend tokens `;` and comma tokens `,`. Any type of expression won't be parsed if those two tokens are the current token.
+
+> \~ Fixed an issue with numerical token parsing. Previously you couldn't do things like `1e+3` or `1.2e-3`, but now you can. If this causes any big issues let me know.
 ***
 # Version 0.0.1.4
 Added:
