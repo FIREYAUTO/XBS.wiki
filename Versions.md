@@ -12,6 +12,8 @@ Versions in XBS can be updated as the same version for a couple of days, but aft
 Added:
 > \+ Internal manipulation with self-call token `::`. See the **Internal Manipulation** page for more information.
 
+> \+ Added a new keyword `istype`, see the **XBS Language** page for more information
+
 Removed:
 > \- Nothing
 
