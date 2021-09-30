@@ -8,6 +8,16 @@ To understand the version format, read below:
 
 Versions in XBS can be updated as the same version for a couple of days, but after awhile the version number will be changed.
 ***
+# Version 0.0.1.6:
+Added:
+> \+ New feature for long comments, allows you to create custom syntax with-in the code. This feature will not be documented as it's mainly used for development.
+
+Removed:
+> \- Nothing
+
+Fixed:
+> \~ Nothing
+***
 # Version 0.0.1.5
 Added:
 > \+ Internal manipulation with self-call token `::`. See the **Internal Manipulation** page for more information.
