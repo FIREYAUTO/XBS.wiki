@@ -335,7 +335,7 @@ define Test as {
 ### Istype
 The `istype` keyword is similar to an if statement, but it allows you to check if the type of an expression is a given type. You can choose whether or not the code will error with another keyword, `doerror`.
 ```
-istype <Expression> as <Type> <Optional Keyword: doerror> <Option Code Block>
+istype <Expression> as <Type> <Optional Keyword: doerror> <Optional Code Block>
 ```
 Examples:
 ```
