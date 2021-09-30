@@ -331,3 +331,37 @@ define Test as {
 <<Test;
 <<Test;
 ```
+***
+### Istype
+The `istype` keyword is similar to an if statement, but it allows you to check if the type of an expression is a given type. You can choose whether or not the code will error with another keyword, `doerror`.
+```
+istype <Expression> as <Type> <Optional Keyword: doerror> <Option Code Block>
+```
+Examples:
+```
+istype 100 as number {
+	log("Yep!");
+}
+
+try {
+	istype 100 as string doerror;
+}catch(e){
+	log(e);
+}
+
+istype 100 as object {
+	log("Yes!");
+} else {
+	log("No!");
+}
+
+istype 100 as number {
+	log("Yes!");
+} else {
+	log("No!");
+}
+
+istype 100 as string doerror {
+	#Nothing can reach this code, so no need to add anything
+}
+```
