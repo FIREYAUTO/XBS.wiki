@@ -12,6 +12,8 @@ Versions in XBS can be updated as the same version for a couple of days, but aft
 Added:
 > \+ New feature for long comments, allows you to create custom syntax with-in the code. This feature will not be documented as it's mainly used for development.
 
+> \+ The `define` keyword can now be used as an expression, so you can do stuff like: `set x = define{log("Hello, world!")};<<x;`
+
 Removed:
 > \- Nothing
 
