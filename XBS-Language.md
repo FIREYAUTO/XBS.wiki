@@ -160,7 +160,7 @@ log(test())
 ```
 ***
 ### IsA
-The `isa` keyword is used to check if the object is an instance of a class. It currently does not allow you to check if it's a class of a defined class inside the code.
+The `isa` keyword is used to check if the object is an instance of a class. It currently does not allow you to check if it's a class of a defined class inside the code. **Note: In `Typed XBS`, the last sentence is invalid**
 ```
 <Expression | Object> isa <Expression | Object>
 ```
