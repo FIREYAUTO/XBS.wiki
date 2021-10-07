@@ -67,3 +67,10 @@ In Typed XBS, expressions are parsed differently in some cases. In regular XBS, 
 <Number> &> <Number> #Bitwise Signed right shift
 ~~ <Number> #Bitwise Not
 ```
+***
+### Expression Strings
+Expression Strings are strings that allow you to have expressions inside of them.
+```
+set Name = "Hello";
+log(`Hello, my name is {Name}`);
+```
