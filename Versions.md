@@ -8,7 +8,19 @@ To understand the version format, read below:
 
 Versions in XBS can be updated as the same version for a couple of days, but after awhile the version number will be changed.
 ***
-# Version 0.0.1.6:
+# Version 0.0.1.7
+Added:
+> \+ New type of string, an `expression string`. Allows you to easily make a string with expressions inside of it. Check the **Expressions** page to see how to use this new feature.
+
+> \+ Added a new math function called `nround`, allows you to round a number to a given decimal place. `math.nround(10.1234,2)`
+
+Removed:
+> \- Nothing
+
+Fixed:
+> \~ Nothing
+***
+# Version 0.0.1.6
 Added:
 > \+ New feature for long comments, allows you to create custom syntax with-in the code. This feature will not be documented as it's mainly used for development.
 
