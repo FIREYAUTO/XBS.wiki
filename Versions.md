@@ -18,7 +18,7 @@ Removed:
 > \- Nothing
 
 Fixed:
-> \~ Nothing
+> \~ Fixed a major issue with for number loops. Previously if the starting value was equal to the ending value, the loop would run forever. This was simply because of a comparison operator being incorrect.
 ***
 # Version 0.0.1.6
 Added:
