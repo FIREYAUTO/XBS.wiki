@@ -8,6 +8,16 @@ To understand the version format, read below:
 
 Versions in XBS can be updated as the same version for a couple of days, but after awhile the version number will be changed.
 ***
+# Version 0.0.1.8
+Added:
+> \+ Nothing
+
+Removed:
+> \- Nothing
+
+Fixed:
+> \~ Fixed expressional string expressions not working with whitespace characters. If you run into any new issues please let me know.
+***
 # Version 0.0.1.7
 Added:
 > \+ New type of string, an `expression string`. Allows you to easily make a string with expressions inside of it. Check the **Expressions** page to see how to use this new feature.
