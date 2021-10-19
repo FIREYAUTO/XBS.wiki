@@ -392,3 +392,13 @@ Hi = "Works";
 lockvar Hi;
 Hi = "This errors";
 ```
+***
+### Continue
+You are allowed to skip the current iteration of a loop using the `continue` keyword. This does have some bugs though, because of the current system interpreting XBS.
+Example:
+```
+for(i=1;10;1){
+    if(i>5){continue}
+    log(i)
+}
+```
