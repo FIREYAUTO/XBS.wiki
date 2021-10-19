@@ -402,3 +402,18 @@ for(i=1;10;1){
     log(i)
 }
 ```
+***
+### UpVar
+You can create variables in the upper block by using the `upvar` keyword. This may not always work as intended, and was really added to make some types of obfuscation easier.
+```
+upvar <Name> = <Expression>
+```
+Example:
+```
+define up {
+    upvar hi:string = "Hello, world!";
+}
+
+<<up
+log(hi); #Hello, world!
+```
