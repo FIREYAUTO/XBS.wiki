@@ -365,3 +365,30 @@ istype 100 as string doerror {
 	#Nothing can reach this code, so no need to add anything
 }
 ```
+***
+### Each
+The `each` keyword is identical to a foreach-as loop. It's function was added to allow easier creation of these types of loops.
+```
+each <Expression> as <KeyVariableName>,<ValueVariableName> {
+    <Code>
+}
+```
+Example:
+```
+each ["Hello, world"] as k,v {
+    log(k,v);
+}
+```
+***
+### LockVar
+The `lockvar` keyword allows you to force existing variables to become a constant.
+```
+lockvar <Variable Name>
+```
+Example:
+```
+set Hi = "Hello";
+Hi = "Works";
+lockvar Hi;
+Hi = "This errors";
+```
