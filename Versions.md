@@ -19,7 +19,7 @@ Added:
 > \+ Range syntax `..`, which allows you to create an array between a range of numbers. Example: `1..5`
 
 Removed:
-> \- Nothing
+> \- Made is so the `define` keyword no longer needs an `as` after a variable name. This is completely optional by the way.
 
 Fixed:
 > \~ Fixed expressional string expressions not working with whitespace characters. If you run into any new issues please let me know.
