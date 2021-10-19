@@ -74,3 +74,18 @@ Expression Strings are strings that allow you to have expressions inside of them
 set Name = "Hello";
 log(`Hello, my name is {Name}`);
 ```
+***
+### Range Syntax
+You are allowed to create an array between a min and max value in XBS. The syntax to do this is: `..`
+```
+<Number> .. <Number>
+```
+Example:
+```
+set x = 1..5
+log(x)
+#>
+Expected Output:
+1,2,3,4,5
+<#
+```
