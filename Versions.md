@@ -18,6 +18,8 @@ Added:
 
 > \+ Range syntax `..`, which allows you to create an array between a range of numbers. Example: `1..5`
 
+> \+ Added a new way to declare variables. This is a special way, it allows you to declare variables in the upper block. Uses the `upvar` keyword.
+
 Removed:
 > \- Made is so the `define` keyword no longer needs an `as` after a variable name. This is completely optional by the way.
 
