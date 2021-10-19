@@ -11,6 +11,9 @@ Versions in XBS can be updated as the same version for a couple of days, but aft
 # Version 0.0.1.8
 Added:
 > \+ `continue` keyword which allows you to skip an iteration of a loop.
+> \+ `each` keyword which is identical to `foreach(k,v as {}){}` loops.
+> \+ `lockvar` keyword, which can force a variable to be a constant.
+> \+ Range syntax `..`, which allows you to create an array between a range of numbers. Example: `1..5`
 
 Removed:
 > \- Nothing
