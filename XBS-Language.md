@@ -395,6 +395,7 @@ Hi = "This errors";
 ***
 ### Continue
 You are allowed to skip the current iteration of a loop using the `continue` keyword. This does have some bugs though, because of the current system interpreting XBS.
+
 Example:
 ```
 for(i=1;10;1){
@@ -416,4 +417,24 @@ define up {
 
 <<up
 log(hi); #Hello, world!
+```
+***
+### Exit
+Using the `exit` keyword you can exit the current stack (Aka any block of code). May cause bugs.
+
+Example:
+```
+func equals1(x){
+	(x<1)&=>exit;
+	log(`x=1? {x==1}, x is {x}`);
+}
+
+equals1(0);
+equals1(1);
+equals1(2);
+#>
+Output:
+x=1? true, x is 1
+x=1? false, x is 2
+<#
 ```
