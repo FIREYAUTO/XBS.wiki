@@ -14,6 +14,8 @@ Added:
 
 > \+ Added a new syntax for the `as` keyword. Check the Keyword page for more information.
 
+> \+ Added some new array methods. `append`, `prepend`, `delete`. Will be working on a page that will go into detail on all of the globals.
+
 Removed:
 > \- Nothing
 
