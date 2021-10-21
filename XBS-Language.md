@@ -438,3 +438,21 @@ x=1? true, x is 1
 x=1? false, x is 2
 <#
 ```
+***
+### As Statement
+You've most likely seen the `as` keyword before. It's used in foreach loops and each loops! But, this keyword has another use which can be very useful for some programs. Its main functionality can be complex, but should make more sense after I discuss it. The as statement requires an expression; this expression is very important for how the code will be interpreted. After the expression, you put a code block. Code blocks are ran in the CondState function in the interpreter, which checks for things like returns or other similar keywords. The as statement modifies this, and before every expression in the code it will check if the expression you gave is true; if it's not it will stop the execution of code inside the main as statement code block. Hopefully this all made sense.
+```
+as <Expression> {
+    <Code>
+}
+```
+Example:
+```
+set x = 1;
+log("Reached");
+as x == 1 {
+    log("Reached too!");
+    x = 2;
+    log("Not reached!");
+}
+```
