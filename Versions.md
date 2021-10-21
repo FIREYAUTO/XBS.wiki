@@ -23,6 +23,8 @@ Removed:
 
 Fixed:
 > \~ Attempted to fix skipping if statements.
+
+> \~ Fixed an issue with the round operator `~`, this would previously error: `~(10/3)`.
 ***
 # Version 0.0.1.8
 Added:
