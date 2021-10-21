@@ -11,6 +11,7 @@ __mod = func(self,Value) #Fires when the "mod" operator is called on this object
 __index = func(self,Name) #Fires when the object is indexed
 __setindex = func(self,Name,Value) #Fires when an index in the object is set
 __unm = func(self) #Fires when the "unm" operator is called on this object
+__fdiv = func(self,Value) #Fires when the "floor div" operator is called on this object
 ```
 ***
 ### Raw Functions
