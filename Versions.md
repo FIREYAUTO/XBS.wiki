@@ -12,6 +12,8 @@ Versions in XBS can be updated as the same version for a couple of days, but aft
 Added:
 > \+ Added a new `exit` keyword. Allows you to exit the current stack, but doesn't take any parameters.
 
+> \+ Added a new syntax for the `as` keyword. Check the Keyword page for more information.
+
 Removed:
 > \- Nothing
 
