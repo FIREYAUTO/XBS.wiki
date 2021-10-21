@@ -16,11 +16,13 @@ Added:
 
 > \+ Added some new array methods. `append`, `prepend`, `delete`. Will be working on a page that will go into detail on all of the globals.
 
+> \+ Added a new operator, `//` floor division. Basically just `math.floor(a/b)`. Has an advanced object method `__fdiv`.
+
 Removed:
 > \- Nothing
 
 Fixed:
-> \~ Nothing
+> \~ Attempted to fix skipping if statements.
 ***
 # Version 0.0.1.8
 Added:
