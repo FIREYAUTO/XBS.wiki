@@ -40,6 +40,7 @@ Operators are for math operations. They allow you to add, subtract, multiply, di
 <Expression> - <Expression> #Subtract
 <Expression> * <Expression> #Multiply
 <Expression> / <Expression> #Divide
+<Expression> // <Expression> #Floor Divide (math.floor(a/b))
 <Expression> ^ <Expression> #Exponent
 <Expression> % <Expression> #Modulus
 ~<Expression> #Round
