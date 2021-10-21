@@ -25,6 +25,8 @@ Removed:
 
 Fixed:
 > \~ Fixed expressional string expressions not working with whitespace characters. If you run into any new issues please let me know.
+
+> \~ Fixed a major issue that has been in the language since it was made. CondState (every interpreted block of code except for functions and the main stack) wouldn't stop upper CondStates if you returned, broke a loop, or continued a loop iteration. This is now fixed; if you run into any issues please tell me.
 ***
 # Version 0.0.1.7
 Added:
