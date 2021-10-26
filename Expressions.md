@@ -90,3 +90,28 @@ Expected Output:
 1,2,3,4,5
 <#
 ```
+***
+### Pipe Operator
+The pipe operator `|>` is very useful for performing multiple expressions with the same inputs. Here's how to use it:
+```
+|>(<Expression>,<...Expressions>)<Complex Expression>
+```
+The usage above probably doesn't make much sense, so I'll provide some examples which should clarify some things.
+```
+#Adds a value called "hi" to both objects x & y
+set x = {}
+set y = {}
+|>(x,y):hi=true;
+log(x.hi); #true
+log(y.hi); #true
+
+#Calls both functions with "Hello, world!"
+|>(log,warn)("Hello, world!");
+
+#Makes an array with both indexes of "hi" in both objects x & y
+set x = {hi="Works"};
+set y = {hi="Yep"};
+set z = |>(x,y).hi;
+log(z[0]); #Works
+log(z[1]); #Yep
+```
