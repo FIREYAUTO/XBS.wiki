@@ -8,6 +8,16 @@ To understand the version format, read below:
 
 Versions in XBS can be updated as the same version for a couple of days, but after awhile the version number will be changed.
 ***
+# Version 0.0.1.10
+Added:
+> \+ Added a new operator called a pipe operator `|>`. It's very useful for performing multiple expressions with the same inputs.
+
+Removed:
+> \- Nothing
+
+Fixed:
+> \~ Nothing
+***
 # Version 0.0.1.9
 Added:
 > \+ Added a new `exit` keyword. Allows you to exit the current stack, but doesn't take any parameters.
