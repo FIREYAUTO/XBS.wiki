@@ -125,6 +125,8 @@ func ArrayAdd(Array:array,Number:number):array{
 	send NewArray;
 }
 
-log(ArrayAdd([1,2,3],1));
-log(|>(1,2,3)+1)
+set Array:[number] = [1,2,3];
+
+log(ArrayAdd(Array,1));
+log(|>(*Array)+1);
 ```
