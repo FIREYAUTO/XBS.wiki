@@ -12,6 +12,8 @@ Versions in XBS can be updated as the same version for a couple of days, but aft
 Added:
 > \+ Added a new operator called a pipe operator `|>`. It's very useful for performing multiple expressions with the same inputs.
 
+> \+ Added a new operator called an expressional pipe operator `<|`, it's basically used for the same things as the pipe operator except it uses expressions instead of complex expressions.
+
 Removed:
 > \- Nothing
 
