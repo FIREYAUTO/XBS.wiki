@@ -18,7 +18,7 @@ Removed:
 > \- Nothing
 
 Fixed:
-> \~ Nothing
+> \~ Fixed an issue with if statements again, apparently if the condition was not true and some other checks failed, it wouldn't jump back to the previous token. This is fixed now, and if statements and anything after should function properly now.
 ***
 # Version 0.0.1.9
 Added:
