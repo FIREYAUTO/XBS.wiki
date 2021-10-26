@@ -115,3 +115,16 @@ set z = |>(x,y).hi;
 log(z[0]); #Works
 log(z[1]); #Yep
 ```
+Another usage is like below. The `ArrayAdd` function and the pipe operator both do the same thing in this case:
+```
+func ArrayAdd(Array:array,Number:number):array{
+	set NewArray:array = [];
+	each Array as k,v {
+		NewArray:[k]=v+Number;
+	}
+	send NewArray;
+}
+
+log(ArrayAdd([1,2,3],1));
+log(|>(1,2,3)+1)
+```
