@@ -143,4 +143,13 @@ set x = {
 }
 |>(x,x.t):Test="Hello, world!";
 <|(*|>(x,x.t).Test)=>log(_);
+
+#This example uses an Add function which can add as many arguments as you put in.
+func Add(*Numbers:[number]=[]):number {
+	set Result:number = 0;
+	<|(*Numbers)=>Result+=_;
+	send Result;
+}
+
+log(Add(1,2,3)); #6
 ```
