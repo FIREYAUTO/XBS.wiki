@@ -130,3 +130,17 @@ set Array:[number] = [1,2,3];
 log(ArrayAdd(Array,1));
 log(|>(*Array)+1);
 ```
+### Expressional Pipe Operator
+The expressional pipe operator `<|` allows you to parse an expression with multiple values. The only difference is that each value is stored as a variable called `_`. 
+```
+<|(1,2,3)=>log(_);
+```
+Examples:
+```
+#This example combines the pipe operator & the expressional pipe operator.
+set x = {
+	t={}
+}
+|>(x,x.t):Test="Hello, world!";
+<|(*|>(x,x.t).Test)=>log(_);
+```
