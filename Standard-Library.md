@@ -24,7 +24,7 @@ This page will cover the **Typed XBS** Standard Library Globals. This page is no
 
 > `load(Code:string,Globals:object):function`<br>This function will return a function that runs the given code with the given globals.
 
-> `rnd(Min:number,Max:number):number`<br>This function will return a number between the min and max numbers. **This function is deprecated, and replaced by `math.random`.
+> `rnd(Min:number,Max:number):number`<br>This function will return a number between the min and max numbers. **This function is deprecated, and replaced by `math.random`**.
 
 > `time():number`<br>This function will return the number of seconds since the Unix Epoch timestamp.
 
