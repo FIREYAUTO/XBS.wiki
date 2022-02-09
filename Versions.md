@@ -8,6 +8,9 @@ To understand the version format, read below:
 
 Versions in XBS can be updated as the same version for a couple of days, but after awhile the version number will be changed.
 ***
+# Note
+This page will be wiped once I rewrite the wiki for the new XBS language
+***
 # Version 0.0.1.10
 Added:
 > \+ Added a new operator called a pipe operator `|>`. It's very useful for performing multiple expressions with the same inputs.
