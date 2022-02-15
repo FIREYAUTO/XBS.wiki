@@ -1,3 +1,5 @@
+This wiki is outdated, as the XBS rewrite has new features and the internal components have changed. A rewrite will be on the way soon or is already currently happening.
+
 XBS Programming Language Wiki
 
 # XBS Documentation
