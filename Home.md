@@ -2,3 +2,4 @@
 
 # Navigation
 
+[Statements](https://github.com/FIREYAUTO/XBS/wiki/Statements)
