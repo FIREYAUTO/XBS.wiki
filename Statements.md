@@ -166,3 +166,29 @@ class <Variable Name> {
 ```
 destruct [ <Variable Name>, ... ] <Expression>
 ```
+***
+# Others
+***
+### Chunk Statement
+
+```
+chunk {
+    <Code>
+}
+```
+
+### Using Statement
+
+```
+using <Expression> exclude [ <Variable Name>, ... ] {
+    <Code>
+}
+```
+
+### StackUp Statement
+
+```
+stackup {
+    <Code>
+}
+```
