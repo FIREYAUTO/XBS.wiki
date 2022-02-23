@@ -60,3 +60,23 @@ Expressions are parts of code that allow for manipulating data much more.
 ```
 <Expression> in <Expression>
 ```
+
+## Indexing
+
+```
+<Expression> . <Identifier>
+<Expression> [ <Expression> ]
+```
+
+## Increment & Decrement Operators
+
+```
+<Expression> ++
+<Expression> --
+```
+
+## ACP Operator
+
+```
+=> <Statement>
+```
