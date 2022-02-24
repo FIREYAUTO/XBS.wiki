@@ -127,7 +127,7 @@ Example:
 ```
 
 ## Pipe Operator
-The pipe operator is a complex operator which allows for calling multiple expressions with the same complex expression. May not always work as intended, still working out some of the bugs.
+The pipe operator is a complex operator which allows for calling multiple expressions with the same complex expression.
 
 ```
 |> ( <Expression>, ... ) <Complex Expression>
