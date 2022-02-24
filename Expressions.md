@@ -210,3 +210,16 @@ Example:
 ```
 log(*[1,2,3]) #1,2,3
 ```
+***
+# Assignment
+There are multiple assignment operators which can be used to change variables and indexes in lists.
+```
+<Expression> += <Expression>    #Sets the first expressions value to the first expressions value plus the second expressions value
+<Expression> -= <Expression>    #Sets the first expressions value to the first expressions value minus the second expressions value
+<Expression> *= <Expression>    #Sets the first expressions value to the first expressions value multiplied by the second expressions value
+<Expression> /= <Expression>    #Sets the first expressions value to the first expressions value divided by the second expressions value
+<Expression> %= <Expression>    #Sets the first expressions value to the first expressions value modulus by the second expressions value
+<Expression> ^= <Expression>    #Sets the first expressions value to the first expressions value to the power of the second expressions value
+<Expression> %%= <Expression>    #Sets the first expressions value to the first expressions value percent of the second expressions value
+<Expression> //= <Expression>    #Sets the first expressions value to the floor of the first expressions value divided by the second expressions value
+```
