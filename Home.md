@@ -9,3 +9,5 @@
 * [Global Settings](https://github.com/FIREYAUTO/XBS/wiki/Global-Settings)
 * [Type System](https://github.com/FIREYAUTO/XBS/wiki/Type-System)
 * [Class Statements](https://github.com/FIREYAUTO/XBS/wiki/Class-Statements)
+* [Advanced Object Methods](https://github.com/FIREYAUTO/XBS/wiki/Advanced-Object-Methods)
+* [Standard Library](https://github.com/FIREYAUTO/XBS/wiki/Standard-Library)
