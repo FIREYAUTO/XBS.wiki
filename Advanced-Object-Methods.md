@@ -26,3 +26,15 @@ __bitlshift(self, Number)    #Called when the bitlshift operator (<<) is used on
 __bitrshift(self, Number)    #Called when the bitrshift operator (>>) is used on the object.
 __bitzrshift(self, Number)    #Called when the bitzrshift operator (&>) is used on the object.
 ```
+***
+# Examples
+```
+set Object = {
+	Number = 1,
+	__add = func(self,Number){
+		send self.Number + Number;
+	}
+}
+
+log(Object + 2) #3
+```
