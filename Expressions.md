@@ -14,6 +14,7 @@ Math operators allow you to perform mathematical calculations
 <Expression> ^ <Expressions>    #Exponent
 <Expression> // <Expressions>    #Floor Divide
 <Expression> %% <Expressions>    #Percent Of ((E1/100)*E2)
+~ <Expression>    #Round
 ``` 
 
 ## Conditional Operators
