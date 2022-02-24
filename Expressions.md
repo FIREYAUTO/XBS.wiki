@@ -189,3 +189,13 @@ Example:
 ```
 log("Hello, world!");    #This example is used in the standard library
 ```
+
+## Self-Calling Functions
+Self-Calling functions is a combination of indexing and calling. Self-calling is used for object-oriented programming. When self-calling, the first parameter of a function will always be the object that you're self-calling from.
+```
+<Expression> :: <Identifier> ( <Expression>, ... )
+```
+Example:
+```
+Test::Print("Hello, world!");    #This example would only work if there is a function declared in an object called "Print".
+```
