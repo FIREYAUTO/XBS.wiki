@@ -156,3 +156,20 @@ func Add(*Numbers:[number]=[]):number{
 
 log(Add(1,2,3)); #6
 ```
+
+## Length Operator
+The length operator will return the length of the given expression. Only works with strings and arrays
+```
+? <Expression>
+```
+
+## Ternary Operator
+The ternary operator is basically a short-hand if-else statement. It will run and return the given expressions based off the initial condition.
+```
+<Expression> ? <Expression> : <Expression>
+```
+Example:
+```
+1 == 1 ? "Yes" : "No";    #Yes
+0 == 1 ? "Yes" : "No";    #No
+```
