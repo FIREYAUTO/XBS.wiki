@@ -179,3 +179,13 @@ Using parentheses will group the expression after, allowing you to control expre
 ```
 ( <Expression> )
 ```
+
+## Calling Functions
+Calling functions requires you to use the `()` syntax. Using the `()` syntax after an expression is what calling is.
+```
+<Expression> ( <Expression>, ... )
+```
+Example:
+```
+log("Hello, world!");    #This example is used in the standard library
+```
