@@ -1,5 +1,3 @@
-> Note: This page is not finished. There are plans to add information for every type of statement in XBS, as well as finishing up with adding the rest of the statements.
-
 Statements are chunks of code that lay the foundation for expressions and other operations.
 
 # Flow Control
@@ -200,6 +198,11 @@ The destruct statement allows you to declare many variables from within an objec
 
 ```
 destruct [ <Variable Name>, ... ] <Expression>
+```
+Example:
+```
+destruct [Hello,World] {Hello="World",default="None"};
+log(Hello,World); #World,None
 ```
 ***
 # Others
