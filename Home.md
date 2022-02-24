@@ -2,5 +2,5 @@
 
 # Navigation
 
-[Statements](https://github.com/FIREYAUTO/XBS/wiki/Statements)
-[Expressions](https://github.com/FIREYAUTO/XBS/wiki/Expressions)
+* [Statements](https://github.com/FIREYAUTO/XBS/wiki/Statements)
+* [Expressions](https://github.com/FIREYAUTO/XBS/wiki/Expressions)
