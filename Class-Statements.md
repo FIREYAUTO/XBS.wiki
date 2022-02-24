@@ -13,7 +13,7 @@ set <Variable Name> = <Expression>
 ```
 ### const
 ```
-set <Variable Name> = <Expression>
+const <Variable Name> = <Expression>
 ```
 ### undefined
 ```
