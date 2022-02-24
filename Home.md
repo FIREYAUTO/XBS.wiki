@@ -11,3 +11,4 @@
 * [Class Statements](https://github.com/FIREYAUTO/XBS/wiki/Class-Statements)
 * [Advanced Object Methods](https://github.com/FIREYAUTO/XBS/wiki/Advanced-Object-Methods)
 * [Standard Library](https://github.com/FIREYAUTO/XBS/wiki/Standard-Library)
+* [Versions](https://github.com/FIREYAUTO/XBS/wiki/Versions)
