@@ -1,5 +1,5 @@
 # Introduction
-This page will cover the **Typed XBS** Standard Library Globals. This page is not done yet, so please be patient.
+This page will cover the **XBS** Standard Library Globals. This page is not done yet, so please be patient.
 > To understand the formatting for function parameters in this page, you must have knowledge in XBS array unpacking & XBS typed variables
 ***
 # Globals
