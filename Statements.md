@@ -7,6 +7,7 @@ Statements are chunks of code that lay the foundation for expressions and other 
 ## Conditional Statements
 
 ### If Statement
+The if statement will run code if the given conditions are met.
 
 ```
 if ( <Exression> ) {
@@ -19,6 +20,7 @@ if ( <Exression> ) {
 ```
 
 ### As Statement
+The as statement will run the code as long as the condition is met, each part of the stack inside the code is checked to see if the requirements are still met.
 
 ```
 as <Expression> {
@@ -27,6 +29,7 @@ as <Expression> {
 ```
 
 ### Switch Statement
+The switch statement is similar to an if-else chain statement, although it's a much better practice. It will run the cases if they match the original expression, and if there is a `def` case, it will run if no other cases matched the requirement.
 
 ```
 switch <Expression> {
@@ -41,6 +44,7 @@ switch <Expression> {
 ```
 
 ### Try Statement
+The try statement will run the given code in a protected environment, allowing for errors to be caught inside the `catch` block
 
 ```
 try {
@@ -56,6 +60,7 @@ try {
 ## Loops
 
 ### For Loop
+The for loop allows you to run a loop a precise amount of times, with a custom increment. Will run the code until the given condition is met.
 
 ```
 for ( <Variable Declaration> ; <Condition> ; <Variable Increment> ) {
@@ -64,6 +69,7 @@ for ( <Variable Declaration> ; <Condition> ; <Variable Increment> ) {
 ```
 
 ### Foreach Loop
+The foreach loop will loop through a list or object, allowing for multiple types of looping. The foreach-in will use the keys in the provided list, while a foreach-of will use the value. If you use a foreach-as loop, it will use both key and value, requiring to variable names.
 
 ```
 foreach ( <Variable Names> <as|of|in> <Expression> ) {
@@ -72,6 +78,7 @@ foreach ( <Variable Names> <as|of|in> <Expression> ) {
 ```
 
 ### While Loop
+The while loop will loop the given code until the condition is met; pretty much the most basic loop this language offers.
 
 ```
 while ( <Expression> ) {
@@ -80,6 +87,7 @@ while ( <Expression> ) {
 ```
 
 ### Repeat Loop
+The repeat loop will loop a precise amount of times. The `as <Variable Name>` is completely optional.
 
 ```
 repeat <Number> as <Variable Name> {
@@ -91,27 +99,40 @@ repeat <Number> as <Variable Name> {
 ## Stack Manipulators
 
 ### Send Statement
+The send statement will return data out of a function, halting the completion of the function.
 
 ```
 send <Expression>
 ```
 
 ### Stop Statement
+The stop statement will stop a loop.
 
 ```
 stop
 ```
 
 ### Continue Statement
+The continue statement will stop the current iteration of a loop.
 
 ```
 continue
 ```
 
 ### Exit Statement
+The exit statement will stop the completion of the current stack.
 
 ```
 exit
+```
+
+### StackUp Statement
+The stackup statement will run the given code in the parent stack, allowing for some hacky ways to manipulate the language.
+
+```
+stackup {
+    <Code>
+}
 ```
 
 ***
@@ -120,24 +141,28 @@ exit
 ## Declaration
 
 ### Set
+The set statement allows you to declare variables. After the first variable declaration, if you put a comma, you can repeat the process of putting `<Variable Name> = <Expression>` to declare another variable without redefining the original keyword. This also works with `const` and `upvar`.
 
 ```
 set <Variable Name> = <Expression>
 ```
 
 ### Const
+The const statement allows to define constant variables, which cannot be changed.
 
 ```
 const <Variable Name> = <Expression>
 ```
 
 ### Upvar
+The upvar statement allows you to declare a variable in the upper stack, which can be used by `define` statements to add variables to a scope.
 
 ```
 upvar <Variable Name> = <Expression>
 ```
 
 ### Functions
+The func keyword allows you to define a function. The parameters of the function aren't required to have a `= <Expression>`, as this is an optional default for the given parameter.
 
 ```
 func <Variable Name> ( <Name> = <Expression>, ... ) {
@@ -146,14 +171,23 @@ func <Variable Name> ( <Name> = <Expression>, ... ) {
 ```
 
 ### Define
+The define statement will declare a variable with a define object, which allows you to run a block of code without calling a function
 
 ```
 define <Variable Name> {
     <Code>
 }
 ```
+Running define objects:
+```
+define Test {
+    log("Hello, world!");
+}
+<<Test;
+```
 
 ### Class
+The class statement is extremely important for object-oriented programming. It allows you to create custom classes which can be created using the `new` operator. Class Statements can be found on a separate wiki page.
 
 ```
 class <Variable Name> {
@@ -162,6 +196,7 @@ class <Variable Name> {
 ```
 
 ### Destruct
+The destruct statement allows you to declare many variables from within an object.
 
 ```
 destruct [ <Variable Name>, ... ] <Expression>
@@ -170,6 +205,7 @@ destruct [ <Variable Name>, ... ] <Expression>
 # Others
 ***
 ### Chunk Statement
+The chunk statement runs the given block of code--it doesn't require any form of condition. This was mainly added to allow for some kind of obfuscation.
 
 ```
 chunk {
@@ -178,6 +214,7 @@ chunk {
 ```
 
 ### Using Statement
+The using statement will run the given code in a special stack which inherits all properties in the given object, excluding the list of provided identifiers. Each inherited property is declared as a variable. The `exclude [ <Variable Name>, ... ]` is optional  
 
 ```
 using <Expression> exclude [ <Variable Name>, ... ] {
@@ -185,10 +222,30 @@ using <Expression> exclude [ <Variable Name>, ... ] {
 }
 ```
 
-### StackUp Statement
+### Del Statement
+The del statement allows you to delete variables, although this may have issues with asynchronous stacks running separately from this one.
 
 ```
-stackup {
-    <Code>
-}
+del <Variable Name>
+```
+
+### Unset Statement
+The unset statement allows you to unset indexes in lists or objects. An example would be `unset Hello.World`.
+
+```
+unset <Expression>
+```
+
+### Swap Statement
+The swap statement allows you to swap variables.
+
+```
+swap <Variable Name> <Variable Name>
+```
+
+### Lockvar Statement
+The lockvar statement will lock the given variable, making it a constant.
+
+```
+lockvar <Variable Name>
 ```
