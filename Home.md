@@ -4,3 +4,5 @@
 
 * [Statements](https://github.com/FIREYAUTO/XBS/wiki/Statements)
 * [Expressions](https://github.com/FIREYAUTO/XBS/wiki/Expressions)
+* [Datatypes](https://github.com/FIREYAUTO/XBS/wiki/Datatypes)
+* [Comments](https://github.com/FIREYAUTO/XBS/wiki/Comments)
