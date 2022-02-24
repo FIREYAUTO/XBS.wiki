@@ -106,12 +106,33 @@ set Test = new Class("Name Here")
 ```
 
 ## Pipe Operator
-The pipe operator is a complex operator which allows for calling multiple expressions with the same complex expression
+The pipe operator is a complex operator which allows for calling multiple expressions with the same complex expression. May not always work as intended, still working out some of the bugs.
 
 ```
 |> ( <Expression>, ... ) <Complex Expression>
 ```
 Example:
 ```
+set x=1,
+    y=2;
+log(x,y); #1,2
+|>(x,y)=10;
+log(x,y); #10,10
+```
 
+## EPipe Operator
+The epipe operator is similar to a loop, but it will run the expression after in a new stack with a provided variable name for each value inside the `()`.
+
+```
+<| { <Variable Name> } ( <Expression>, ... ) <Expression>
+```
+Example:
+```
+func Add(*Numbers:[number]=[]):number{
+    set Result:number = 0;
+    <|(*Numbers)Result+=_;
+    send Result;
+}
+
+log(Add(1,2,3)); #6
 ```
