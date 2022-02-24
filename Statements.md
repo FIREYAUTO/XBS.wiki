@@ -167,6 +167,26 @@ func <Variable Name> ( <Name> = <Expression>, ... ) {
     <Code>
 }
 ```
+Extra Information:
+
+Functions allow for vararg parameters, which is a type of parameter which is an array, but when calling the function you can use as many arguments as you want.
+```
+func <Variable Name> ( * <Name> = <Expression>, ... ) {
+    <Code>
+}
+```
+Example (Advanced):
+```
+func Add(*Numbers = []){
+	set Result = 0;
+	foreach (Number of Numbers){
+		Result += Number;
+	}
+	send Result;
+}
+
+log(Add(1,2,3)) #6
+``` 
 
 ### Define
 The define statement will declare a variable with a define object, which allows you to run a block of code without calling a function
