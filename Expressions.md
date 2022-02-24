@@ -3,6 +3,7 @@ Expressions are parts of code that allow for manipulating data much more.
 # Operators
 
 ## Math Operators
+Math operators allow you to perform mathematical calculations
 
 ```
 <Expression> + <Expressions>    #Add
@@ -16,6 +17,7 @@ Expressions are parts of code that allow for manipulating data much more.
 ``` 
 
 ## Conditional Operators
+Conditional operators allow you to compare expressions
 
 ```
 <Expression> == <Expression>    #Equals
@@ -28,6 +30,7 @@ Expressions are parts of code that allow for manipulating data much more.
 ```
 
 ## Logical Operators
+Logical operators allow you to group expressions.
 
 ```
 <Expression> & <Expression>    #And
@@ -36,6 +39,7 @@ Expressions are parts of code that allow for manipulating data much more.
 ```
 
 ## Bitwise Operators
+Bitwise operators allow you to perform bitwise operations on expressions.
 
 ```
 <Expression> && <Expression>    #Bitwise And
@@ -50,18 +54,21 @@ Expressions are parts of code that allow for manipulating data much more.
 # Others
 
 ## IsA Operator
+The isa operator allows you to check if the first expression is an instance of the second expression. Used for classes.
 
 ```
 <Expression> isa <Expression>
 ```
 
 ## In Operator
+The in operator allows you to check if a specific value is inside of another. For strings, it will check if the first expression is inside the second, the same goes for lists. In objects, it will check if the first expression is a key inside the second expression.
 
 ```
 <Expression> in <Expression>
 ```
 
 ## Indexing
+Indexing allows you to get data inside of just about anything in the language.
 
 ```
 <Expression> . <Identifier>
@@ -69,6 +76,7 @@ Expressions are parts of code that allow for manipulating data much more.
 ```
 
 ## Increment & Decrement Operators
+These operators allows you to increment and decrement variables or indexes.
 
 ```
 <Expression> ++
@@ -76,7 +84,23 @@ Expressions are parts of code that allow for manipulating data much more.
 ```
 
 ## ACP Operator
+The ACP operator (Advanced Chunk Parsing Operator) parses the code in front as if it were a statement. 
 
 ```
 => <Statement>
+```
+Example:
+```
+1==1&=>set x = true; #If this is false, x will not be set to true.
+```
+
+## New Operator
+The new operator allows you to create a new instance of the given class.
+
+```
+new <Expression>
+```
+Example:
+```
+set Test = new Class("Name Here")
 ```
