@@ -200,3 +200,13 @@ Example:
 ```
 Test::Print("Hello, world!");    #This example would only work if there is a function declared in an object called "Print".
 ```
+
+## Array Unpacking
+Array unpacking allows you to unpack arrays in specific parts of code. It will basically put all things inside the given list into the place you're unpacking it at. **Note: This will not work everywhere.**
+```
+* <Expression>
+```
+Example:
+```
+log(*[1,2,3]) #1,2,3
+```
