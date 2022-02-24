@@ -82,6 +82,7 @@ string, number, boolean, object, array, function, null, any
 <Type> & <Type>    #Type Join Operator (Checks if the data matches both types)
 <Type> | <Type>    #Type Or Operator (Checks if the data matches the first type or the second type)
 ? <Type>    #Is Null Operator (Checks if the data matches the given type or if it matches null)
+! <Type>    #Type Not Operator (Checks if the data doesn't match the given type)
 ```
 ***
 ## Lists
