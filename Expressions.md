@@ -1,6 +1,6 @@
 Expressions are parts of code that allow for manipulating data much more.
 
-# Operators
+# Basic Operators
 
 ## Math Operators
 Math operators allow you to perform mathematical calculations
@@ -51,7 +51,7 @@ Bitwise operators allow you to perform bitwise operations on expressions.
 ~~ <Expression>    #Bitwise Not
 ```
 ***
-# Others
+# Other Operators
 
 ## IsA Operator
 The isa operator allows you to check if the first expression is an instance of the second expression. Used for classes.
