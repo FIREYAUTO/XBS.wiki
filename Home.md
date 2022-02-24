@@ -6,3 +6,4 @@
 * [Expressions](https://github.com/FIREYAUTO/XBS/wiki/Expressions)
 * [Datatypes](https://github.com/FIREYAUTO/XBS/wiki/Datatypes)
 * [Comments](https://github.com/FIREYAUTO/XBS/wiki/Comments)
+* [Global Settings](https://github.com/FIREYAUTO/XBS/wiki/Global-Settings)
