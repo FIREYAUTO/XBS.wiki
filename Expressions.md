@@ -173,3 +173,9 @@ Example:
 1 == 1 ? "Yes" : "No";    #Yes
 0 == 1 ? "Yes" : "No";    #No
 ```
+
+## Parentheses
+Using parentheses will group the expression after, allowing you to control expressional parsing.
+```
+( <Expression> )
+```
