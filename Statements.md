@@ -224,6 +224,12 @@ using <Expression> exclude [ <Variable Name>, ... ] {
     <Code>
 }
 ```
+Example:
+```
+using {Hi=true,log=false} exclude [log] {
+    log(Hi); #true
+}
+```
 
 ### Del Statement
 The del statement allows you to delete variables, although this may have issues with asynchronous stacks running separately from this one.
