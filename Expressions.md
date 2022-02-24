@@ -105,6 +105,26 @@ Example:
 set Test = new Class("Name Here")
 ```
 
+## Range Operator
+The range operator will return an array of the first number to the second number.
+```
+<Expression> .. <Expression>
+```
+Example:
+```
+1 .. 3   #The same as [1, 2, 3]
+```
+
+## Index Range Operator
+The index range operator can only be used inside indexes that use the `[]` syntax. This operator will return the given array but only from the first number to the second number.
+```
+[ <Expression> : <Expression> ]
+```
+Example:
+```
+[1, 2, 3, 4, 5][0 : 2]    #The same as [1, 2, 3]
+```
+
 ## Pipe Operator
 The pipe operator is a complex operator which allows for calling multiple expressions with the same complex expression. May not always work as intended, still working out some of the bugs.
 
