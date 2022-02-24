@@ -104,3 +104,14 @@ Example:
 ```
 set Test = new Class("Name Here")
 ```
+
+## Pipe Operator
+The pipe operator is a complex operator which allows for calling multiple expressions with the same complex expression
+
+```
+|> ( <Expression>, ... ) <Complex Expression>
+```
+Example:
+```
+
+```
