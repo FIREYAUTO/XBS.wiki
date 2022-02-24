@@ -8,3 +8,4 @@
 * [Comments](https://github.com/FIREYAUTO/XBS/wiki/Comments)
 * [Global Settings](https://github.com/FIREYAUTO/XBS/wiki/Global-Settings)
 * [Type System](https://github.com/FIREYAUTO/XBS/wiki/Type-System)
+* [Class Statements](https://github.com/FIREYAUTO/XBS/wiki/Class-Statements)
