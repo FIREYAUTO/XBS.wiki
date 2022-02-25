@@ -24,6 +24,18 @@ upvar <Variable Name>: <Type> = <Expression>
 destruct [ <Variable Name>: <Type>, ... ] <Expression>
 ```
 
+### Foreach & Each Loops
+You can declare types in foreach & each loops.
+```
+foreach ( <Variable Name>: <Type>, ... <in | of | as> <Expression> ) {
+    <Code>
+}
+
+each <Expression> as <Variable Name>: <Type>, ... {
+    <Code>
+}
+```
+
 ## Functions
 
 ### Parameters
