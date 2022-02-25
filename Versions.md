@@ -1,3 +1,22 @@
 This page will go over the various versions of XBS.
 
 # Versions
+***
+## XBS 1.0
+This is the first version of the XBS rewrite, so the information below will go over language changes from old XBS.
+
+**Added**
+>* New for loop syntax
+>* Types for `foreach` & `each` loop variables
+>* New type check operator `:=`
+>* Optional variable name for epipe operator `<|{<Variable Name>}`
+>* New class statement syntax
+>* Function parameters & destruct variable names can be defined as constants using `<const>`
+>* Index range operator `:`; see the expressions page for more information
+>* Type support for global settings.
+>* Ternary statement syntax change `<Expression> ? <Expression> : <Expression>`
+**Fixed**
+>* Nothing
+**Removed**
+>* `istype` statement
+>* Comment language extending syntax
