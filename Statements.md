@@ -186,7 +186,26 @@ func Add(*Numbers = []){
 }
 
 log(Add(1,2,3)) #6
-``` 
+```
+Function parameters also allow for const variables, although the syntax is different from traditional const declarations.
+```
+func <Variable Name> ( <Variable Name> <<const>> ) {
+    <Code>
+}
+```
+Example:
+```
+func Test ( Name <const> ) {
+	try {
+		Name = "This errors";
+	}catch Error{
+		log(Error);
+	}
+	log(Name);
+}
+
+Test("Hello, world!");
+```
 
 ### Define
 The define statement will declare a variable with a define object, which allows you to run a block of code without calling a function
@@ -224,6 +243,17 @@ Example:
 destruct [Hello,World] {Hello="World",default="None"};
 log(Hello,World); #World,None
 ```
+You can also define constants in the destruct statement the same way as a function parameter.
+```
+destruct [ <Variable Name> <<const>>, ... ] <Expression>
+```
+Example:
+```
+destruct [ Test <const>	] { Test = true };
+log(Test);
+Test = false; #This errors
+```
+
 ***
 # Others
 ***
