@@ -15,6 +15,7 @@ This is the first version of the XBS rewrite, so the information below will go o
 >* Index range operator `:`; see the expressions page for more information
 >* Type support for global settings.
 >* Ternary statement syntax change `<Expression> ? <Expression> : <Expression>`
+>* New `stackup` statement; see statements page for more information
 
 **Fixed**
 >* Nothing
