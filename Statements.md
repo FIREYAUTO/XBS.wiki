@@ -47,7 +47,7 @@ The try statement will run the given code in a protected environment, allowing f
 ```
 try {
     <Code>
-} catch ( <Variable Name> ) {
+} catch <Variable Name> {
     <Code>
 } finally {
     <Code>
