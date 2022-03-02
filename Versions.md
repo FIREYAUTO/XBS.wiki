@@ -4,10 +4,11 @@ This page will go over the various versions of XBS.
 ***
 ## XBS 1.05
 **Added**
->* Nothing
+>* Decimal numbers can start with `.<Number>`, which is equivalent to `0.<Number>`
 
 **Fixed**
 >* Comma expressions have been fixed. They were previously parsed before the complex expression in the ParseExpression function for the AST, this is changed now. This fix could be reverted if any major issues occur with existing XBS code.
+>* Fixed some number parsing with expressional strings.
 
 **Removed**
 >* Nothing
