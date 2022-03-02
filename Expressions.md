@@ -76,6 +76,11 @@ Indexing allows you to get data inside of just about anything in the language.
 <Expression> . <Identifier>
 <Expression> [ <Expression> ]
 ```
+If you are setting indexes, you can declare them as constants or with types:
+```
+<Expression> . <Identifier> <<const> | <settype <Type>>> = <Expression>
+<Expression> [ <Expression> ] <<const> | <settype <Type>>> = <Expression>
+```
 
 ## Increment & Decrement Operators
 These operators allows you to increment and decrement variables or indexes.
