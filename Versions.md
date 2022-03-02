@@ -2,6 +2,17 @@ This page will go over the various versions of XBS.
 
 # Versions
 ***
+## XBS 1.05
+**Added**
+>* Nothing
+
+**Fixed**
+>* Comma expressions have been fixed. They were previously parsed before the complex expression in the ParseExpression function for the AST, this is changed now. This fix could be reverted if any major issues occur with existing XBS code.
+
+**Removed**
+>* Nothing
+
+***
 ## XBS 1.0
 This is the first version of the XBS rewrite, so the information below will go over language changes from old XBS.
 
