@@ -4,7 +4,8 @@ This page will go over the various versions of XBS.
 ***
 ## XBS 1.05
 **Added**
->* Decimal numbers can start with `.<Number>`, which is equivalent to `0.<Number>`
+>* Decimal numbers can start with `.<Number>`, which is equivalent to `0.<Number>`.
+>* `<const>` can be used inside an object for keys to declare them as constants in the object. Example: `{ pi <const>: number = 3.14 }`.
 
 **Fixed**
 >* Comma expressions have been fixed. They were previously parsed before the complex expression in the ParseExpression function for the AST, this is changed now. This fix could be reverted if any major issues occur with existing XBS code.
