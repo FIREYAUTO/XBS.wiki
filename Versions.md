@@ -12,6 +12,7 @@ This page will go over the various versions of XBS.
 >* Comma expressions have been fixed. They were previously parsed before the complex expression in the ParseExpression function for the AST, this is changed now. This fix could be reverted if any major issues occur with existing XBS code.
 >* Fixed some number parsing with expressional strings.
 >* The advanced object methods `__index` and `__setindex` will ignore private properties in classes.
+>* Class statements can end with a `;` now to prevent issues like identifier error after complex expression.
 
 **Removed**
 >* Nothing
