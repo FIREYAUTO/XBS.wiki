@@ -13,6 +13,7 @@ This page will go over the various versions of XBS.
 >* Fixed some number parsing with expressional strings.
 >* The advanced object methods `__index` and `__setindex` will ignore private properties in classes.
 >* Class statements can end with a `;` now to prevent issues like identifier error after complex expression.
+>* Expression lists (arrays, calling functions, ect) can have an additional comma, previously it would error if there was one before the ending token. `[1,2,3,]` works now.
 
 **Removed**
 >* Nothing
