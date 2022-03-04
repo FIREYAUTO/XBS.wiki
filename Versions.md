@@ -11,6 +11,7 @@ This page will go over the various versions of XBS.
 >* Improved token recognition in errors
 >* Improved `IState` internals for data propagation
 >* Improved the `TransferVariable` function for `IState` class.
+>* Issue where it would error if an advanced object method was attempted on `null`.
 
 **Removed**
 >* Nothing
