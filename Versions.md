@@ -7,7 +7,7 @@ This page will go over the various versions of XBS.
 >* Nothing
 
 **Fixed**
->* Type-checking would previously say "on line undefined at index undefined", this is fixed now.
+>* Type-checking would previously say "on line undefined at index undefined" when erroring, this is fixed now.
 >* Improved token recognition in errors
 >* Improved `IState` internals for data propagation
 >* Improved the `TransferVariable` function for `IState` class.
