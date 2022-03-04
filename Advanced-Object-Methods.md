@@ -10,6 +10,7 @@ __mod(self, Number)    #Called when the mod operator (%) is used on the object
 __pow(self, Number)    #Called when the pow operator (^) is used on the object
 __percentof(self, Number)    #Called when the percentof (%%) operator is used on the object
 __floordiv(self, Number)    #Called when the floordiv (//) operator is used on the object
+__isnull(self, Value)    #Called when the isnull (??) operator is used on the object
 __index(self, Name)    #Called when the index operator is used on the object
 __setindex(self, Name, Value)    #Called when an index in the object is being set
 __eq(self, *Parameters)    #Called when the equals operator (==) is used on the object. Will be called when the not equals operator is used, but it will return the opposite value.
