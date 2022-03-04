@@ -29,6 +29,7 @@ Conditional operators allow you to compare expressions
 <Expression> <= <Expression>    #Less than or equal to
 <Expression> != <Expression>    #Not Equals
 <Expression> := <Type Expression>    #Equals Type
+<Expression> ?? <Expression>    #Returns the second expression if the first expression is null.
 ```
 
 ## Logical Operators
@@ -227,5 +228,6 @@ There are multiple assignment operators which can be used to change variables an
 <Expression> %= <Expression>    #Sets the first expressions value to the first expressions value modulus by the second expressions value
 <Expression> ^= <Expression>    #Sets the first expressions value to the first expressions value to the power of the second expressions value
 <Expression> %%= <Expression>    #Sets the first expressions value to the first expressions value percent of the second expressions value
-<Expression> //= <Expression>    #Sets the first expressions value to the floor of the first expressions value divided by the second expressions value
+<Expression> //= <Expression>    #Sets the first expressions value to the floor of the first expressions value divided by the second expressions 
+<Expression> ??= <Expression>    #Sets the first expressions value to the second expression if the first expression is null
 ```
