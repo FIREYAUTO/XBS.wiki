@@ -4,7 +4,7 @@ This page will go over the various versions of XBS.
 ***
 ## XBS 1.1
 **Added**
->* Nothing
+>* IsNull Operator `??`, and the IsNull-Assignment Operator `??=`.
 
 **Fixed**
 >* Type-checking would previously say "on line undefined at index undefined" when erroring, this is fixed now.
