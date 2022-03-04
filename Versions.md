@@ -2,6 +2,19 @@ This page will go over the various versions of XBS.
 
 # Versions
 ***
+## XBS 1.1
+**Added**
+>* Nothing
+
+**Fixed**
+>* Type-checking would previously say "on line undefined at index undefined", this is fixed now.
+>* Improved token recognition in errors
+>* Improved `IState` internals for data propagation
+>* Improved the `TransferVariable` function for `IState` class.
+
+**Removed**
+>* Nothing
+
 ## XBS 1.05
 **Added**
 >* Decimal numbers can start with `.<Number>`, which is equivalent to `0.<Number>`.
