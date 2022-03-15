@@ -5,6 +5,7 @@ This page will go over the various versions of XBS.
 ## XBS 1.1
 **Added**
 >* IsNull Operator `??`, and the IsNull-Assignment Operator `??=`.
+>* `GetType` has custom types now. Example: `defineobject`.
 
 **Fixed**
 >* Type-checking would previously say "on line undefined at index undefined" when erroring, this is fixed now.
