@@ -6,6 +6,7 @@ This page will go over the various versions of XBS.
 **Added**
 >* `locktype` statement
 >* `vartype` statement
+>* XBS closures for extended language features in the standard library and more.
 
 **Fixed**
 >* Nothing
