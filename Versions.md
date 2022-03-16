@@ -2,6 +2,18 @@ This page will go over the various versions of XBS.
 
 # Versions
 ***
+## XBS 1.2
+**Added**
+>* `locktype` statement
+>* `vartype` statement
+
+**Fixed**
+>* Nothing
+
+**Removed**
+>* Nothing
+
+***
 ## XBS 1.1
 **Added**
 >* IsNull Operator `??`, and the IsNull-Assignment Operator `??=`.
