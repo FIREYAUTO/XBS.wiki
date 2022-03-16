@@ -122,3 +122,18 @@ Using the type check operator (`:=`), you can check if the given expression matc
 ```
 <Expression> := <Type>
 ```
+***
+# Type Coercion
+There are multiple statements that allow you to add to types on variables
+### VarType
+The `vartype` statement allows you to set the type of the given variable under the following conditions:
+* The variable is a constant **but** doesn't have a type
+* The variable's type is not locked
+```
+vartype <Variable Name> = <Type>
+```
+### LockType
+The `locktype` statement allows you to lock the type of the given variables.
+```
+locktype <Variable Name>, ...<Variable Name>
+```
