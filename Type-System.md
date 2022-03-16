@@ -126,7 +126,7 @@ Using the type check operator (`:=`), you can check if the given expression matc
 # Type Coercion
 There are multiple statements that allow you to add to types on variables
 ### VarType
-The `vartype` statement allows you to set the type of the given variable under the following conditions:
+The `vartype` statement allows you to set the type of the given variable under the following conditions separately:
 * The variable is a constant **but** doesn't have a type
 * The variable's type is not locked
 ```
