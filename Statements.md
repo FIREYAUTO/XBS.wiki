@@ -159,6 +159,14 @@ The upvar statement allows you to declare a variable in the upper stack, which c
 upvar <Variable Name> = <Expression>
 ```
 
+### Let
+
+The `let` statement is an alternative to the `set` statement.
+
+```
+let <Variable Name> = <Expression>
+```
+
 ### Functions
 The func keyword allows you to define a function. The parameters of the function aren't required to have a `= <Expression>`, as this is an optional default for the given parameter.
 
