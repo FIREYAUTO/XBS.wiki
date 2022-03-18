@@ -7,6 +7,7 @@ This page will go over the various versions of XBS.
 >* `locktype` statement
 >* `vartype` statement
 >* XBS closures for extended language features in the standard library and more.
+>* `let` statement, which is just an alternative to the `set` statement.
 
 **Fixed**
 >* Nothing
