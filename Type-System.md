@@ -19,6 +19,12 @@ const <Variable Name>: <Type> = <Expression>
 upvar <Variable Name>: <Type> = <Expression>
 ```
 
+### let
+
+```
+let <Variable Name>: <Type> = <Expression>
+```
+
 ### destruct
 ```
 destruct [ <Variable Name>: <Type>, ... ] <Expression>
