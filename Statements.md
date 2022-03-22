@@ -118,6 +118,8 @@ repeat <Number> as <Variable Name> {
 ***
 ## Stack Manipulators
 
+A stack is a block of code with its own properties, basically any block of code.
+
 ### Send Statement
 The send statement will return data out of a function, halting the completion of the function.
 
