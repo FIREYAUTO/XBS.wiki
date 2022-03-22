@@ -25,6 +25,15 @@ as <Expression> {
     <Code>
 }
 ```
+Example:
+```
+set x = 1;
+as x == 1 {
+	log("x = 1");
+	x = 2;
+	log("x = 1");
+}
+```
 
 ### Switch Statement
 The switch statement is similar to an if-else chain statement, although it's a much better practice. It will run the cases if they match the original expression, and if there is a `def` case, it will run if no other cases matched the requirement.
