@@ -83,6 +83,12 @@ foreach ( <Variable Names> <as|of|in> <Expression> ) {
     <Code>
 }
 ```
+Example:
+```
+for(set i=1;i<=10;i++){
+	log(`{i} is even? {i%2==0}`);
+}
+```
 
 ### While Loop
 The while loop will loop the given code until the condition is met; pretty much the most basic loop this language offers.
