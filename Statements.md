@@ -98,7 +98,7 @@ foreach(k,v as x){
 ```
 
 ### While Loop
-The while loop will loop the given code until the condition is met; pretty much the most basic loop this language offers.
+The while loop will loop the given code until the condition is not met; pretty much the most basic loop this language offers.
 
 ```
 while ( <Expression> ) {
