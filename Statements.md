@@ -82,7 +82,7 @@ for(set i=1;i<=10;i++){
 ```
 
 ### Foreach Loop
-The foreach loop will loop through a list or object, allowing for multiple types of looping. The foreach-in will use the keys in the provided list, while a foreach-of will use the value. If you use a foreach-as loop, it will use both key and value, requiring to variable names.
+The foreach loop will loop through a list or object, allowing for multiple types of looping. The foreach-in will use the keys in the provided list, while a foreach-of will use the value. If you use a foreach-as loop, it will use both key and value, requiring two variable names.
 
 ```
 foreach ( <Variable Names> <as|of|in> <Expression> ) {
