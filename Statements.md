@@ -67,7 +67,7 @@ try {
 ## Loops
 
 ### For Loop
-The for loop allows you to run a loop a precise amount of times, with a custom increment. Will run the code until the given condition is met.
+The for loop allows you to run a loop a precise amount of times, with a custom increment. Will run the code until the given condition is not met.
 
 ```
 for ( <Variable Declaration> ; <Condition> ; <Variable Increment> ) {
