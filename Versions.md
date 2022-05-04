@@ -2,6 +2,17 @@ This page will go over the various versions of XBS.
 
 # Versions
 ***
+## XBS 1.3
+**Added**
+>* New type checking additions. You can specify a function return type `():<Type Expression>` in a type expression. You can make type templates now. More details about both in the type system page.
+
+**Fixed**
+>* Nothing
+
+**Removed**
+>* Nothing
+
+***
 ## XBS 1.2
 **Added**
 >* `locktype` statement
