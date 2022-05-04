@@ -116,11 +116,31 @@ There are two types of object types: Typed Keys, Named Keys
 { [ <Type> ]: <Type> }    #Typed Keys (Checks if all keys and values match their corresponding type)
 { <Identifier>: <Type> }    #Named Keys (Checks if the values in the object match their corresponding type)
 ```
+
+### Function Return Types
+```
+(): <Type>
+```
+### Type Templates
+Type templates are another form of type customization.
+```
+<Type> < <Type>, ... >
+```
+Example:
+```
+settype arr <a> = [a];
+
+set x: arr <number> = [1,2,3];
+```
 ***
 # Custom Types
 Using the `settype` statement, you can define a custom type.
 ```
 settype <Variable Name> = <Type>
+```
+You can also declare type template names in the `settype` statement.
+```
+settype <Variable Name> < <Variable Name>, ... > = <Type>
 ```
 ***
 # Type Checking
