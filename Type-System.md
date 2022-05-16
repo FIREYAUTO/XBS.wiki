@@ -116,7 +116,8 @@ There are two types of object types: Typed Keys, Named Keys
 { [ <Type> ]: <Type> }    #Typed Keys (Checks if all keys and values match their corresponding type)
 { <Identifier>: <Type> }    #Named Keys (Checks if the values in the object match their corresponding type)
 ```
-
+***
+## Other Type Syntax
 ### Function Return Types
 ```
 (): <Type>
