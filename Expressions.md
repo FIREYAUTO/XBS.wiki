@@ -1,4 +1,4 @@
-Expressions are parts of code that allow for manipulating data much more.
+Expressions are parts of code that allow for manipulating data.
 
 # Basic Operators
 
