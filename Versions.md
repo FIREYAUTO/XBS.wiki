@@ -64,9 +64,6 @@ This page will go over the various versions of XBS.
 ## XBS 1.0
 This is the first version of the XBS rewrite, so the information below will go over language changes from old XBS.
 
-```diff
-+ hi
-```
 **Added**
 >* New for loop syntax
 >* Types for `foreach` & `each` loop variables
